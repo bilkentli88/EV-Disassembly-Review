@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+generated_figures/
+local_runs/
+*.pt
+# The completed supplementary pilot checkpoints are part of this artifact.
+!additional_analyses/action_group_pilot/results/models/*.pt
+*.ubj
+*.tar
+*.tar.gz
+raw_exports/
+EV_Final_Experiment_Exports.zip

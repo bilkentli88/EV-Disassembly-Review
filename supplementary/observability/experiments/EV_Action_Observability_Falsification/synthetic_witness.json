@@ -1,0 +1,92 @@
+{
+  "initial_edges": [
+    [
+      "b",
+      "d"
+    ],
+    [
+      "d",
+      "b"
+    ],
+    [
+      "a",
+      "c"
+    ],
+    [
+      "c",
+      "a"
+    ],
+    [
+      "p",
+      "q"
+    ],
+    [
+      "a",
+      "x"
+    ],
+    [
+      "b",
+      "y"
+    ],
+    [
+      "c",
+      "z"
+    ]
+  ],
+  "removed_prefix": [
+    [
+      "b",
+      "d"
+    ],
+    [
+      "d",
+      "b"
+    ],
+    [
+      "a",
+      "c"
+    ],
+    [
+      "c",
+      "a"
+    ],
+    [
+      "p",
+      "q"
+    ]
+  ],
+  "remaining_edges": [
+    [
+      "a",
+      "x"
+    ],
+    [
+      "b",
+      "y"
+    ],
+    [
+      "c",
+      "z"
+    ]
+  ],
+  "candidate_parts": [
+    "a",
+    "b",
+    "c"
+  ],
+  "target": "a",
+  "graph": [
+    "a",
+    "b"
+  ],
+  "history": [
+    "a",
+    "c"
+  ],
+  "joint": [
+    "a"
+  ],
+  "bound_graph": 0.5,
+  "bound_history": 0.5,
+  "bound_joint": 1.0
+}

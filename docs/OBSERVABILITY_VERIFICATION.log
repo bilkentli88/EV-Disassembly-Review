@@ -1,0 +1,124 @@
+
+=== scripts/verify_repository.py ===
+{
+  "status": "PASS",
+  "manifest_files": 2273,
+  "notebooks": 17,
+  "python_code_cells_syntax_checked": 323,
+  "principal_notebook_hashes_and_code_cells_verified": 3,
+  "scope": "Integrity, notebook structural checks and Python syntax; no notebook execution or full nbformat schema check"
+}
+
+=== scripts/verify_saved_statistics.py ===
+{
+  "e9": {
+    "fits": 150,
+    "products": 10,
+    "primary_tests": 4,
+    "all_contrast_intervals_checked": 12,
+    "p_holm": [
+      0.015625,
+      0.015625,
+      0.015625,
+      0.015625
+    ]
+  },
+  "e10": {
+    "fits": 300,
+    "products": 10,
+    "primary_tests": 6,
+    "all_contrast_intervals_checked": 18,
+    "p_holm": [
+      0.0234375,
+      0.0234375,
+      0.0234375,
+      0.0234375,
+      0.0234375,
+      0.53125
+    ]
+  },
+  "e11": {
+    "fits": 210,
+    "products": 10,
+    "primary_tests": 2,
+    "all_contrast_intervals_checked": 6,
+    "p_holm": [
+      0.00390625,
+      0.00390625
+    ]
+  },
+  "provenance_and_retained_cpu_diagnostic": "passed; no checkpoint reevaluation performed"
+}
+
+=== scripts/verify_state_records.py ===
+{
+  "e9": {
+    "fit_records": 150,
+    "state_rows": 34065,
+    "e9_reused_endpoints": 0
+  },
+  "e10": {
+    "fit_records": 300,
+    "state_rows": 68130,
+    "e9_reused_endpoints": 120
+  },
+  "e11": {
+    "fit_records": 210,
+    "state_rows": 47691,
+    "e9_reused_endpoints": 0
+  },
+  "status": "PASS: all 660 saved fit/state records; no feature regeneration or model fitting"
+}
+
+=== scripts/verify_additional_analyses.py ===
+{
+  "status": "PASS",
+  "distributed_additional_archive_sha256": "162fe30dc180e7a5fe94d2571477ccb21b8b6b4321fb7688a174d848c28a97d6",
+  "s5": {
+    "states": 2271,
+    "products": 10,
+    "equal_product_bounds": {
+      "initial_scalar_bound": 0.505797247776554,
+      "state_scalar_bound": 0.5221073718823634,
+      "recorded_action_bound": 0.6137897844217971
+    }
+  },
+  "s6_manifest_files": 530,
+  "s6_notebook_code_cells_syntax_checked": 7,
+  "s6": {
+    "status": "PASS",
+    "fresh_checkpoints": 72,
+    "evaluation_records": 180,
+    "unique_score_exports": 90,
+    "unique_state_rows": 18378,
+    "maximum_metric_reconstruction_error": 1.6653345369377348e-16
+  },
+  "scope": "Saved-table and score reconstruction, checkpoint hashes and syntax only; no fresh raw-data reconstruction, checkpoint inference or training; saved numerical arrays and checkpoints unchanged."
+}
+
+=== supplementary/observability/verify_extended.py ===
+Archive: 27 SHA-256 entries; nested ZIP integrity and 17 Python sources checked
+Audit: 2,271 states, 300,937 candidates, crossing counts and product-equal bounds verified
+base_bound       52.247367
+graph_bound      54.611558
+history_bound    55.573137
+joint_bound      57.399108
+Pilot: 60 score vectors, 1,805,622 scores, 13,626 state records; max metric error 9.89e-17
+                     h1      h3     mrr   bound
+condition                                      
+base            41.5899 59.9923 53.6235 52.2474
+graph           43.1448 61.0914 54.7630 54.3953
+graph_scrambled 42.7915 61.1226 54.6563 57.3151
+joint           42.8049 60.9358 54.6002 57.3151
+recency         41.0621 59.8750 53.3657 55.5731
+scrambled       41.2316 60.0060 53.4392 55.5731
+PASS — saved-output verification only; no feature reconstruction or new model fitting.
+
+=== scripts/verify_s5_alignment.py ===
+candidate_size_s5 vs candidate_size_new: 2271/2271 match
+recorded_action_multiplicity_s5 vs recorded_action_multiplicity_new: 2271/2271 match
+initial_scalar_multiplicity vs R1_frozen_multiplicity: 2271/2271 match
+state_scalar_multiplicity vs R2_dynamic_multiplicity: 2271/2271 match
+PASS: saved counts only; not full feature or partition equivalence.
+PASS: 178 extracted files match their archived copies byte for byte.
+ALL CHECKS PASSED. No fresh feature construction or training performed.

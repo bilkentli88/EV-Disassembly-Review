@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "comparison": "Original audit outputs versus standalone NumPy/pandas reconstruction",
+  "tolerance": 1e-12,
+  "states": 2271,
+  "products": 10
+}

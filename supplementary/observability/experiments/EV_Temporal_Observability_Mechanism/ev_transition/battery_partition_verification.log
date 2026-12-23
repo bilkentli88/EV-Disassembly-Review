@@ -1,0 +1,5 @@
+recency_uniform == uniform_target_history at all states
+recency_target == history_bound at all states
+count_recency_uniform == uniform_target_history at all states
+count_uniform == uniform_target_base at all states
+role_skill_uniform == uniform_target_base at all states

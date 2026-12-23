@@ -1,0 +1,2272 @@
+battery_id,battery,position,stage,oracle_switch_bound,stage_switch_bound,joint_bound,graph_strictly_better,history_strictly_better,equal,crossing_target_classes
+1,Fiat 500e,0,early,0.0142857142857142,0.0142857142857142,0.0142857142857142,False,False,True,False
+1,Fiat 500e,1,early,0.0144927536231884,0.0144927536231884,0.0144927536231884,False,False,True,False
+1,Fiat 500e,2,early,0.0147058823529411,0.0147058823529411,0.0147058823529411,False,False,True,False
+1,Fiat 500e,3,early,0.0149253731343283,0.0149253731343283,0.0149253731343283,False,False,True,False
+1,Fiat 500e,4,early,0.0151515151515151,0.0151515151515151,0.0151515151515151,False,False,True,False
+1,Fiat 500e,5,early,0.0153846153846153,0.0153846153846153,0.0153846153846153,False,False,True,False
+1,Fiat 500e,6,early,0.015625,0.015625,0.015625,False,False,True,False
+1,Fiat 500e,7,early,0.0158730158730158,0.0158730158730158,0.0158730158730158,False,False,True,False
+1,Fiat 500e,8,early,0.0161290322580645,0.0161290322580645,0.0161290322580645,False,False,True,False
+1,Fiat 500e,9,early,0.0163934426229508,0.0163934426229508,0.0163934426229508,False,False,True,False
+1,Fiat 500e,10,early,0.0166666666666666,0.0166666666666666,0.0166666666666666,False,False,True,False
+1,Fiat 500e,11,early,0.0169491525423728,0.0169491525423728,0.0169491525423728,False,False,True,False
+1,Fiat 500e,12,early,0.0172413793103448,0.0172413793103448,0.0172413793103448,False,False,True,False
+1,Fiat 500e,13,early,0.0175438596491228,0.0175438596491228,0.0175438596491228,False,False,True,False
+1,Fiat 500e,14,early,0.0178571428571428,0.0178571428571428,0.0178571428571428,False,False,True,False
+1,Fiat 500e,15,early,0.0181818181818181,0.0181818181818181,0.0181818181818181,False,False,True,False
+1,Fiat 500e,16,early,0.0185185185185185,0.0185185185185185,0.0185185185185185,False,False,True,False
+1,Fiat 500e,17,early,0.0188679245283018,0.0188679245283018,0.0188679245283018,False,False,True,False
+1,Fiat 500e,18,early,0.0192307692307692,0.0192307692307692,0.0192307692307692,False,False,True,False
+1,Fiat 500e,19,early,0.0196078431372549,0.0196078431372549,0.0196078431372549,False,False,True,False
+1,Fiat 500e,20,early,0.02,0.02,0.02,False,False,True,False
+1,Fiat 500e,21,early,0.0204081632653061,0.0204081632653061,0.0204081632653061,False,False,True,False
+1,Fiat 500e,22,early,0.0208333333333333,0.0208333333333333,0.0208333333333333,False,False,True,False
+1,Fiat 500e,23,early,0.0212765957446808,0.0212765957446808,0.0212765957446808,False,False,True,False
+1,Fiat 500e,24,early,0.0217391304347826,0.0217391304347826,0.0217391304347826,False,False,True,False
+1,Fiat 500e,25,early,0.0222222222222222,0.0222222222222222,0.0222222222222222,False,False,True,False
+1,Fiat 500e,26,early,0.0227272727272727,0.0227272727272727,0.0227272727272727,False,False,True,False
+1,Fiat 500e,27,early,0.0232558139534883,0.0232558139534883,0.0232558139534883,False,False,True,False
+1,Fiat 500e,28,early,0.0238095238095238,0.0238095238095238,0.0238095238095238,False,False,True,False
+1,Fiat 500e,29,early,0.024390243902439,0.024390243902439,0.024390243902439,False,False,True,False
+1,Fiat 500e,30,early,0.025,0.025,0.025,False,False,True,False
+1,Fiat 500e,31,early,0.0256410256410256,0.0256410256410256,0.0256410256410256,False,False,True,False
+1,Fiat 500e,32,early,0.0263157894736842,0.0263157894736842,0.0263157894736842,False,False,True,False
+1,Fiat 500e,33,early,0.027027027027027,0.027027027027027,0.027027027027027,False,False,True,False
+1,Fiat 500e,34,early,0.0277777777777777,0.0277777777777777,0.0277777777777777,False,False,True,False
+1,Fiat 500e,35,early,0.0285714285714285,0.0285714285714285,0.0285714285714285,False,False,True,False
+1,Fiat 500e,36,early,0.0294117647058823,0.0294117647058823,0.0294117647058823,False,False,True,False
+1,Fiat 500e,37,early,0.0303030303030303,0.0303030303030303,0.0303030303030303,False,False,True,False
+1,Fiat 500e,38,early,0.03125,0.03125,0.03125,False,False,True,False
+1,Fiat 500e,39,early,0.032258064516129,0.032258064516129,0.032258064516129,False,False,True,False
+1,Fiat 500e,40,early,0.0333333333333333,0.0333333333333333,0.0333333333333333,False,False,True,False
+1,Fiat 500e,41,early,0.0344827586206896,0.0344827586206896,0.0344827586206896,False,False,True,False
+1,Fiat 500e,42,early,0.0357142857142857,0.0357142857142857,0.0357142857142857,False,False,True,False
+1,Fiat 500e,43,early,0.037037037037037,0.037037037037037,0.037037037037037,False,False,True,False
+1,Fiat 500e,44,early,0.0384615384615384,0.0384615384615384,0.0384615384615384,False,False,True,False
+1,Fiat 500e,45,early,0.04,0.04,0.04,False,False,True,False
+1,Fiat 500e,46,early,0.0416666666666666,0.0416666666666666,0.0416666666666666,False,False,True,False
+1,Fiat 500e,47,early,0.0434782608695652,0.0434782608695652,0.0434782608695652,False,False,True,False
+1,Fiat 500e,48,early,0.0454545454545454,0.0454545454545454,0.0454545454545454,False,False,True,False
+1,Fiat 500e,49,early,0.0476190476190476,0.0476190476190476,0.0476190476190476,False,False,True,False
+1,Fiat 500e,50,early,0.05,0.05,0.05,False,False,True,False
+1,Fiat 500e,51,early,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+1,Fiat 500e,52,early,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+1,Fiat 500e,53,early,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+1,Fiat 500e,54,early,0.0625,0.0625,0.0625,False,False,True,False
+1,Fiat 500e,55,early,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+1,Fiat 500e,56,early,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+1,Fiat 500e,57,early,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+1,Fiat 500e,58,early,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+1,Fiat 500e,59,early,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+1,Fiat 500e,60,early,0.1,0.1,0.1,False,False,True,False
+1,Fiat 500e,61,early,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+1,Fiat 500e,62,early,0.125,0.125,0.125,False,False,True,False
+1,Fiat 500e,63,early,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+1,Fiat 500e,64,early,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+1,Fiat 500e,65,early,0.2,0.2,0.2,False,False,True,False
+1,Fiat 500e,66,early,0.25,0.25,0.25,False,False,True,False
+1,Fiat 500e,67,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,68,early,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,69,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,70,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,71,early,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,72,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,73,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,74,early,0.25,0.25,0.25,False,False,True,False
+1,Fiat 500e,75,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,76,early,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,77,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,78,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,79,early,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,80,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,81,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,82,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,83,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,84,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,85,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,86,early,0.5,0.5,0.5,True,False,False,False
+1,Fiat 500e,87,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,88,early,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,89,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,90,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,91,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,92,early,0.5,0.5,0.5,True,False,False,False
+1,Fiat 500e,93,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,94,early,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,95,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,96,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,97,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,98,early,0.5,0.5,0.5,True,False,False,False
+1,Fiat 500e,99,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,100,early,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,101,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,102,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,103,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,104,early,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,105,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,106,early,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,107,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,108,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,109,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,110,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,111,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,112,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,113,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,114,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,115,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,116,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,117,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,118,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,119,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,120,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,121,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,122,early,1.0,1.0,1.0,True,False,False,False
+1,Fiat 500e,123,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,124,early,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,125,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,126,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,127,middle,0.0277777777777777,0.0277777777777777,0.0277777777777777,False,False,True,False
+1,Fiat 500e,128,middle,0.0285714285714285,0.0285714285714285,0.0285714285714285,False,False,True,False
+1,Fiat 500e,129,middle,0.0294117647058823,0.0294117647058823,0.0294117647058823,False,False,True,False
+1,Fiat 500e,130,middle,0.0303030303030303,0.0303030303030303,0.0303030303030303,False,False,True,False
+1,Fiat 500e,131,middle,0.03125,0.03125,0.03125,False,False,True,False
+1,Fiat 500e,132,middle,0.032258064516129,0.032258064516129,0.032258064516129,False,False,True,False
+1,Fiat 500e,133,middle,0.0333333333333333,0.0333333333333333,0.0333333333333333,False,False,True,False
+1,Fiat 500e,134,middle,0.0344827586206896,0.0344827586206896,0.0344827586206896,False,False,True,False
+1,Fiat 500e,135,middle,0.0357142857142857,0.0357142857142857,0.0357142857142857,False,False,True,False
+1,Fiat 500e,136,middle,0.037037037037037,0.037037037037037,0.037037037037037,False,False,True,False
+1,Fiat 500e,137,middle,0.0384615384615384,0.0384615384615384,0.0384615384615384,False,False,True,False
+1,Fiat 500e,138,middle,0.04,0.04,0.04,False,False,True,False
+1,Fiat 500e,139,middle,0.0416666666666666,0.0416666666666666,0.0416666666666666,False,False,True,False
+1,Fiat 500e,140,middle,0.0434782608695652,0.0434782608695652,0.0434782608695652,False,False,True,False
+1,Fiat 500e,141,middle,0.0454545454545454,0.0454545454545454,0.0454545454545454,False,False,True,False
+1,Fiat 500e,142,middle,0.0476190476190476,0.0476190476190476,0.0476190476190476,False,False,True,False
+1,Fiat 500e,143,middle,0.05,0.05,0.05,False,False,True,False
+1,Fiat 500e,144,middle,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+1,Fiat 500e,145,middle,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+1,Fiat 500e,146,middle,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+1,Fiat 500e,147,middle,1.0,1.0,1.0,True,False,False,False
+1,Fiat 500e,148,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,149,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,150,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,151,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,152,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,153,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,154,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,155,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,156,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,157,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,158,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,159,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,160,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,161,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,162,middle,1.0,1.0,1.0,True,False,False,False
+1,Fiat 500e,163,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,164,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,165,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,166,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,167,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,168,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,169,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,170,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,171,middle,1.0,1.0,1.0,False,True,False,False
+1,Fiat 500e,172,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,173,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,174,middle,0.25,0.25,0.25,False,True,False,False
+1,Fiat 500e,175,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,176,middle,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,177,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,178,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,179,middle,0.25,0.25,0.25,False,True,False,False
+1,Fiat 500e,180,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,181,middle,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,182,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,183,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,184,middle,0.25,0.25,0.25,False,True,False,False
+1,Fiat 500e,185,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,186,middle,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,187,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,188,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,189,middle,0.25,0.25,0.25,False,True,False,False
+1,Fiat 500e,190,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,191,middle,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,192,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,193,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,194,middle,0.25,0.25,0.25,False,True,False,False
+1,Fiat 500e,195,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,196,middle,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,197,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,198,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,199,middle,0.25,0.25,0.25,False,True,False,False
+1,Fiat 500e,200,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,201,middle,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,202,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,203,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,204,middle,0.25,0.25,0.25,False,False,True,False
+1,Fiat 500e,205,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,206,middle,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,207,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,208,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,209,middle,1.0,1.0,1.0,True,False,False,False
+1,Fiat 500e,210,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,211,middle,0.25,0.25,0.25,False,False,True,False
+1,Fiat 500e,212,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,213,middle,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,214,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,215,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,216,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,217,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,218,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,219,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,220,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,221,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,222,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,223,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,224,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,225,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,226,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,227,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,228,middle,1.0,1.0,1.0,True,False,False,False
+1,Fiat 500e,229,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,230,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,231,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,232,middle,1.0,1.0,1.0,True,False,False,False
+1,Fiat 500e,233,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,234,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,235,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,236,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,237,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,238,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,239,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,240,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,241,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,242,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,243,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,244,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,245,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,246,middle,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,247,middle,0.0454545454545454,0.0454545454545454,0.0454545454545454,False,False,True,False
+1,Fiat 500e,248,middle,0.0476190476190476,0.0476190476190476,0.0476190476190476,False,False,True,False
+1,Fiat 500e,249,middle,0.05,0.05,0.05,False,False,True,False
+1,Fiat 500e,250,late,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+1,Fiat 500e,251,late,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+1,Fiat 500e,252,late,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+1,Fiat 500e,253,late,0.0625,0.0625,0.0625,False,False,True,False
+1,Fiat 500e,254,late,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+1,Fiat 500e,255,late,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+1,Fiat 500e,256,late,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+1,Fiat 500e,257,late,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+1,Fiat 500e,258,late,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+1,Fiat 500e,259,late,0.1,0.1,0.1,False,False,True,False
+1,Fiat 500e,260,late,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+1,Fiat 500e,261,late,0.125,0.125,0.125,False,False,True,False
+1,Fiat 500e,262,late,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+1,Fiat 500e,263,late,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+1,Fiat 500e,264,late,0.2,0.2,0.2,False,False,True,False
+1,Fiat 500e,265,late,0.25,0.25,0.25,False,False,True,False
+1,Fiat 500e,266,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,267,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,268,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,269,late,0.0625,0.0625,0.0625,False,False,True,False
+1,Fiat 500e,270,late,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+1,Fiat 500e,271,late,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+1,Fiat 500e,272,late,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+1,Fiat 500e,273,late,1.0,0.5,1.0,True,False,False,False
+1,Fiat 500e,274,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,275,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,276,late,1.0,0.5,1.0,True,False,False,False
+1,Fiat 500e,277,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,278,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,279,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,280,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,281,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,282,late,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+1,Fiat 500e,283,late,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+1,Fiat 500e,284,late,0.1,0.1,0.1,False,False,True,False
+1,Fiat 500e,285,late,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+1,Fiat 500e,286,late,0.125,0.125,0.125,False,False,True,False
+1,Fiat 500e,287,late,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+1,Fiat 500e,288,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,289,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,290,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,291,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,292,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,293,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,294,late,1.0,1.0,1.0,False,True,False,False
+1,Fiat 500e,295,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,296,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,297,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,298,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,299,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,300,late,0.25,0.25,0.25,False,True,False,False
+1,Fiat 500e,301,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,302,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,303,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,304,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,305,late,0.25,0.25,0.25,False,True,False,False
+1,Fiat 500e,306,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,307,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,308,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,309,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,310,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,311,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,312,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,313,late,0.25,0.25,0.25,False,True,False,False
+1,Fiat 500e,314,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,315,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,316,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,317,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,318,late,0.25,0.25,0.25,False,True,False,False
+1,Fiat 500e,319,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,320,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,321,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,322,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,323,late,0.25,0.25,0.25,False,False,True,False
+1,Fiat 500e,324,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,325,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,326,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,327,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,328,late,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+1,Fiat 500e,329,late,0.2,0.2,0.2,False,False,True,False
+1,Fiat 500e,330,late,0.25,0.25,0.25,False,False,True,False
+1,Fiat 500e,331,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,332,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,333,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,334,late,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+1,Fiat 500e,335,late,0.2,0.2,0.2,False,False,True,False
+1,Fiat 500e,336,late,0.25,0.25,0.25,False,False,True,False
+1,Fiat 500e,337,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,338,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,339,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,340,late,1.0,1.0,1.0,False,True,False,False
+1,Fiat 500e,341,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,342,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,343,late,1.0,1.0,1.0,False,True,False,False
+1,Fiat 500e,344,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,345,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,346,late,1.0,1.0,1.0,False,True,False,False
+1,Fiat 500e,347,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,348,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,349,late,0.25,0.25,0.25,False,True,False,False
+1,Fiat 500e,350,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,351,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,352,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,353,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,354,late,0.25,0.25,0.25,False,True,False,False
+1,Fiat 500e,355,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,356,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,357,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,358,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,359,late,0.25,0.25,0.25,False,True,False,False
+1,Fiat 500e,360,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,361,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,362,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,363,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,364,late,0.25,0.25,0.25,False,False,True,False
+1,Fiat 500e,365,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,366,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,367,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,368,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,369,late,0.25,0.25,0.25,False,False,True,False
+1,Fiat 500e,370,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+1,Fiat 500e,371,late,0.5,0.5,0.5,False,False,True,False
+1,Fiat 500e,372,late,1.0,1.0,1.0,False,False,True,False
+1,Fiat 500e,373,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,0,early,0.0238095238095238,0.0238095238095238,0.0238095238095238,False,False,True,False
+2,Chevrolet Spark,1,early,0.024390243902439,0.024390243902439,0.024390243902439,False,False,True,False
+2,Chevrolet Spark,2,early,0.025,0.025,0.025,False,False,True,False
+2,Chevrolet Spark,3,early,0.0256410256410256,0.0256410256410256,0.0256410256410256,False,False,True,False
+2,Chevrolet Spark,4,early,0.0263157894736842,0.0263157894736842,0.0263157894736842,False,False,True,False
+2,Chevrolet Spark,5,early,0.027027027027027,0.027027027027027,0.027027027027027,False,False,True,False
+2,Chevrolet Spark,6,early,0.0277777777777777,0.0277777777777777,0.0277777777777777,False,False,True,False
+2,Chevrolet Spark,7,early,0.0285714285714285,0.0285714285714285,0.0285714285714285,False,False,True,False
+2,Chevrolet Spark,8,early,0.0294117647058823,0.0294117647058823,0.0294117647058823,False,False,True,False
+2,Chevrolet Spark,9,early,0.0303030303030303,0.0303030303030303,0.0303030303030303,False,False,True,False
+2,Chevrolet Spark,10,early,0.03125,0.03125,0.03125,False,False,True,False
+2,Chevrolet Spark,11,early,0.032258064516129,0.032258064516129,0.032258064516129,False,False,True,False
+2,Chevrolet Spark,12,early,0.0333333333333333,0.0333333333333333,0.0333333333333333,False,False,True,False
+2,Chevrolet Spark,13,early,0.0344827586206896,0.0344827586206896,0.0344827586206896,False,False,True,False
+2,Chevrolet Spark,14,early,0.0357142857142857,0.0357142857142857,0.0357142857142857,False,False,True,False
+2,Chevrolet Spark,15,early,0.037037037037037,0.037037037037037,0.037037037037037,False,False,True,False
+2,Chevrolet Spark,16,early,0.0384615384615384,0.0384615384615384,0.0384615384615384,False,False,True,False
+2,Chevrolet Spark,17,early,0.04,0.04,0.04,False,False,True,False
+2,Chevrolet Spark,18,early,0.0416666666666666,0.0416666666666666,0.0416666666666666,False,False,True,False
+2,Chevrolet Spark,19,early,0.0434782608695652,0.0434782608695652,0.0434782608695652,False,False,True,False
+2,Chevrolet Spark,20,early,0.0454545454545454,0.0454545454545454,0.0454545454545454,False,False,True,False
+2,Chevrolet Spark,21,early,0.0476190476190476,0.0476190476190476,0.0476190476190476,False,False,True,False
+2,Chevrolet Spark,22,early,0.05,0.05,0.05,False,False,True,False
+2,Chevrolet Spark,23,early,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+2,Chevrolet Spark,24,early,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+2,Chevrolet Spark,25,early,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+2,Chevrolet Spark,26,early,0.0625,0.0625,0.0625,False,False,True,False
+2,Chevrolet Spark,27,early,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+2,Chevrolet Spark,28,early,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+2,Chevrolet Spark,29,early,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+2,Chevrolet Spark,30,early,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+2,Chevrolet Spark,31,early,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+2,Chevrolet Spark,32,early,0.1,0.1,0.1,False,False,True,False
+2,Chevrolet Spark,33,early,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+2,Chevrolet Spark,34,early,0.125,0.125,0.125,False,False,True,False
+2,Chevrolet Spark,35,early,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+2,Chevrolet Spark,36,early,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+2,Chevrolet Spark,37,early,0.2,0.2,0.2,False,False,True,False
+2,Chevrolet Spark,38,early,0.25,0.25,0.25,False,False,True,False
+2,Chevrolet Spark,39,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+2,Chevrolet Spark,40,early,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,41,early,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,42,early,0.25,0.25,0.25,False,False,True,False
+2,Chevrolet Spark,43,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+2,Chevrolet Spark,44,early,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,45,early,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,46,early,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,47,early,1.0,1.0,1.0,True,False,False,False
+2,Chevrolet Spark,48,early,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,49,early,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,50,early,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,51,early,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,52,early,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,53,early,1.0,1.0,1.0,True,False,False,False
+2,Chevrolet Spark,54,early,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,55,early,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,56,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,57,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,58,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,59,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,60,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,61,middle,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,62,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,63,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,64,middle,0.25,0.25,0.25,False,False,True,False
+2,Chevrolet Spark,65,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+2,Chevrolet Spark,66,middle,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,67,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,68,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,69,middle,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,70,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,71,middle,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,72,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,73,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,74,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,75,middle,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,76,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,77,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,78,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,79,middle,0.5,0.5,0.5,False,True,False,False
+2,Chevrolet Spark,80,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,81,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,82,middle,1.0,1.0,1.0,False,True,False,False
+2,Chevrolet Spark,83,middle,1.0,1.0,1.0,False,True,False,False
+2,Chevrolet Spark,84,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,85,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,86,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,87,middle,1.0,1.0,1.0,False,True,False,False
+2,Chevrolet Spark,88,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,89,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,90,middle,1.0,1.0,1.0,False,True,False,False
+2,Chevrolet Spark,91,middle,1.0,1.0,1.0,False,True,False,False
+2,Chevrolet Spark,92,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,93,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,94,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,95,middle,0.03125,0.03125,0.03125,False,False,True,False
+2,Chevrolet Spark,96,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+2,Chevrolet Spark,97,middle,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,98,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,99,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,100,middle,0.0357142857142857,0.0357142857142857,0.0357142857142857,False,False,True,False
+2,Chevrolet Spark,101,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+2,Chevrolet Spark,102,middle,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,103,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,104,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,105,middle,0.0416666666666666,0.0416666666666666,0.0416666666666666,False,False,True,False
+2,Chevrolet Spark,106,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+2,Chevrolet Spark,107,middle,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,108,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,109,middle,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,110,middle,0.05,0.05,0.05,False,False,True,False
+2,Chevrolet Spark,111,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+2,Chevrolet Spark,112,late,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,113,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,114,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,115,late,0.0625,0.0625,0.0625,False,False,True,False
+2,Chevrolet Spark,116,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+2,Chevrolet Spark,117,late,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,118,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,119,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,120,late,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+2,Chevrolet Spark,121,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+2,Chevrolet Spark,122,late,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,123,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,124,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,125,late,0.125,0.125,0.125,False,False,True,False
+2,Chevrolet Spark,126,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+2,Chevrolet Spark,127,late,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,128,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,129,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,130,late,0.25,0.25,0.25,False,False,True,False
+2,Chevrolet Spark,131,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+2,Chevrolet Spark,132,late,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,133,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,134,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,135,late,0.5,0.5,0.5,False,True,False,False
+2,Chevrolet Spark,136,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,137,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,138,late,1.0,1.0,1.0,False,True,False,False
+2,Chevrolet Spark,139,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,140,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,141,late,1.0,1.0,1.0,False,True,False,False
+2,Chevrolet Spark,142,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,143,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,144,late,1.0,1.0,1.0,False,True,False,False
+2,Chevrolet Spark,145,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,146,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,147,late,1.0,1.0,1.0,False,True,False,False
+2,Chevrolet Spark,148,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,149,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,150,late,1.0,1.0,1.0,False,True,False,False
+2,Chevrolet Spark,151,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,152,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,153,late,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,True,False,False
+2,Chevrolet Spark,154,late,0.2,0.2,0.2,False,False,True,False
+2,Chevrolet Spark,155,late,0.25,0.25,0.25,False,False,True,False
+2,Chevrolet Spark,156,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+2,Chevrolet Spark,157,late,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,158,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,159,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,160,late,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+2,Chevrolet Spark,161,late,0.2,0.2,0.2,False,False,True,False
+2,Chevrolet Spark,162,late,0.25,0.25,0.25,False,False,True,False
+2,Chevrolet Spark,163,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+2,Chevrolet Spark,164,late,0.5,0.5,0.5,False,False,True,False
+2,Chevrolet Spark,165,late,1.0,1.0,1.0,False,False,True,False
+2,Chevrolet Spark,166,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,0,early,0.0285714285714285,0.0285714285714285,0.0285714285714285,False,False,True,False
+3,Hyundai IONIQ 5,1,early,0.0294117647058823,0.0294117647058823,0.0294117647058823,False,False,True,False
+3,Hyundai IONIQ 5,2,early,0.0303030303030303,0.0303030303030303,0.0303030303030303,False,False,True,False
+3,Hyundai IONIQ 5,3,early,0.0384615384615384,0.0384615384615384,0.0384615384615384,False,False,True,False
+3,Hyundai IONIQ 5,4,early,0.03125,0.03125,0.03125,False,False,True,False
+3,Hyundai IONIQ 5,5,early,0.032258064516129,0.032258064516129,0.032258064516129,False,False,True,False
+3,Hyundai IONIQ 5,6,early,0.0333333333333333,0.0333333333333333,0.0333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,7,early,0.04,0.04,0.04,False,False,True,False
+3,Hyundai IONIQ 5,8,early,0.0344827586206896,0.0344827586206896,0.0344827586206896,False,False,True,False
+3,Hyundai IONIQ 5,9,early,0.0357142857142857,0.0357142857142857,0.0357142857142857,False,False,True,False
+3,Hyundai IONIQ 5,10,early,0.037037037037037,0.037037037037037,0.037037037037037,False,False,True,False
+3,Hyundai IONIQ 5,11,early,0.0384615384615384,0.0384615384615384,0.0384615384615384,False,False,True,False
+3,Hyundai IONIQ 5,12,early,0.04,0.04,0.04,False,False,True,False
+3,Hyundai IONIQ 5,13,early,0.0416666666666666,0.0416666666666666,0.0416666666666666,False,False,True,False
+3,Hyundai IONIQ 5,14,early,0.0434782608695652,0.0434782608695652,0.0434782608695652,False,False,True,False
+3,Hyundai IONIQ 5,15,early,0.0454545454545454,0.0454545454545454,0.0454545454545454,False,False,True,False
+3,Hyundai IONIQ 5,16,early,0.0476190476190476,0.0476190476190476,0.0476190476190476,False,False,True,False
+3,Hyundai IONIQ 5,17,early,0.05,0.05,0.05,False,False,True,False
+3,Hyundai IONIQ 5,18,early,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+3,Hyundai IONIQ 5,19,early,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+3,Hyundai IONIQ 5,20,early,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+3,Hyundai IONIQ 5,21,early,0.0625,0.0625,0.0625,False,False,True,False
+3,Hyundai IONIQ 5,22,early,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+3,Hyundai IONIQ 5,23,early,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+3,Hyundai IONIQ 5,24,early,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+3,Hyundai IONIQ 5,25,early,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+3,Hyundai IONIQ 5,26,early,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+3,Hyundai IONIQ 5,27,early,0.1,0.1,0.1,False,False,True,False
+3,Hyundai IONIQ 5,28,early,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+3,Hyundai IONIQ 5,29,early,0.125,0.125,0.125,False,False,True,False
+3,Hyundai IONIQ 5,30,early,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+3,Hyundai IONIQ 5,31,early,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+3,Hyundai IONIQ 5,32,early,0.2,0.2,0.2,False,False,True,False
+3,Hyundai IONIQ 5,33,early,0.25,0.25,0.25,False,False,True,False
+3,Hyundai IONIQ 5,34,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,35,early,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,36,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,37,early,0.0416666666666666,0.0416666666666666,0.0416666666666666,False,False,True,False
+3,Hyundai IONIQ 5,38,early,0.0434782608695652,0.0434782608695652,0.0434782608695652,False,False,True,False
+3,Hyundai IONIQ 5,39,early,0.0454545454545454,0.0454545454545454,0.0454545454545454,False,False,True,False
+3,Hyundai IONIQ 5,40,early,0.0476190476190476,0.0476190476190476,0.0476190476190476,False,False,True,False
+3,Hyundai IONIQ 5,41,early,0.05,0.05,0.05,False,False,True,False
+3,Hyundai IONIQ 5,42,early,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+3,Hyundai IONIQ 5,43,early,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+3,Hyundai IONIQ 5,44,early,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+3,Hyundai IONIQ 5,45,early,0.0625,0.0625,0.0625,False,False,True,False
+3,Hyundai IONIQ 5,46,early,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+3,Hyundai IONIQ 5,47,early,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+3,Hyundai IONIQ 5,48,early,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+3,Hyundai IONIQ 5,49,early,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+3,Hyundai IONIQ 5,50,early,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+3,Hyundai IONIQ 5,51,early,0.1,0.1,0.1,False,False,True,False
+3,Hyundai IONIQ 5,52,early,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+3,Hyundai IONIQ 5,53,early,0.125,0.125,0.125,False,False,True,False
+3,Hyundai IONIQ 5,54,early,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+3,Hyundai IONIQ 5,55,early,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+3,Hyundai IONIQ 5,56,early,0.2,0.2,0.2,False,False,True,False
+3,Hyundai IONIQ 5,57,early,0.25,0.25,0.25,False,False,True,False
+3,Hyundai IONIQ 5,58,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,59,early,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,60,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,61,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,62,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,63,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,64,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,65,early,0.25,0.25,0.25,True,False,False,False
+3,Hyundai IONIQ 5,66,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,67,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,68,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,69,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,70,early,0.5,0.5,0.5,True,False,False,False
+3,Hyundai IONIQ 5,71,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,72,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,73,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,74,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,75,early,0.5,0.5,0.5,True,False,False,False
+3,Hyundai IONIQ 5,76,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,77,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,78,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,79,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,80,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,81,early,0.5,0.5,0.5,True,False,False,False
+3,Hyundai IONIQ 5,82,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,83,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,84,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,85,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,86,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,87,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,88,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,89,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,90,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,91,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,92,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,93,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,94,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,95,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,96,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,97,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,98,early,0.5,0.5,0.5,True,False,False,False
+3,Hyundai IONIQ 5,99,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,100,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,101,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,102,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,103,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,104,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,105,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,106,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,107,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,108,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,109,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,110,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,111,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,112,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,113,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,114,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,115,early,0.5,0.5,0.5,True,False,False,False
+3,Hyundai IONIQ 5,116,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,117,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,118,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,119,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,120,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,121,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,122,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,123,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,124,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,125,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,126,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,127,early,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,128,early,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,129,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,130,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,131,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,132,middle,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,133,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,134,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,135,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,136,middle,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,137,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,138,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,139,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,140,middle,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,141,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,142,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,143,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,144,middle,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,145,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,146,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,147,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,148,middle,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,149,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,150,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,151,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,152,middle,0.5,0.5,0.5,True,False,False,False
+3,Hyundai IONIQ 5,153,middle,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,154,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,155,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,156,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,157,middle,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,158,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,159,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,160,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,161,middle,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,162,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,163,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,164,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,165,middle,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,166,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,167,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,168,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,169,middle,0.5,0.5,0.5,True,False,False,False
+3,Hyundai IONIQ 5,170,middle,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,171,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,172,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,173,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,174,middle,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,175,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,176,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,177,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,178,middle,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,179,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,180,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,181,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,182,middle,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,183,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,184,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,185,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,186,middle,0.5,0.5,0.5,True,False,False,False
+3,Hyundai IONIQ 5,187,middle,1.0,1.0,1.0,True,False,False,False
+3,Hyundai IONIQ 5,188,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,189,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,190,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,191,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,192,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,193,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,194,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,195,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,196,middle,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+3,Hyundai IONIQ 5,197,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,198,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,199,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,200,middle,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,201,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,202,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,203,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,204,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,205,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,206,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,207,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,208,middle,0.2,0.2,0.2,False,False,True,False
+3,Hyundai IONIQ 5,209,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,210,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,211,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,212,middle,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,213,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,214,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,215,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,216,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,217,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,218,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,219,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,220,middle,0.25,0.25,0.25,False,False,True,False
+3,Hyundai IONIQ 5,221,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,222,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,223,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,224,middle,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,225,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,226,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,227,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,228,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,229,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,230,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,231,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,232,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,233,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,234,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,235,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,236,middle,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,237,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,238,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,239,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,240,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,241,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,242,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,243,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,244,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,245,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,246,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,247,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,248,middle,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,249,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,250,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,251,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,252,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,253,middle,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,254,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,255,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,256,middle,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,257,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,258,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,259,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,260,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,261,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,262,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,263,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,264,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,265,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,266,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,267,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,268,late,0.25,0.25,0.25,False,False,True,False
+3,Hyundai IONIQ 5,269,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,270,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,271,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,272,late,1.0,1.0,1.0,False,True,False,False
+3,Hyundai IONIQ 5,273,late,1.0,1.0,1.0,False,True,False,False
+3,Hyundai IONIQ 5,274,late,1.0,1.0,1.0,False,True,False,False
+3,Hyundai IONIQ 5,275,late,1.0,1.0,1.0,False,True,False,False
+3,Hyundai IONIQ 5,276,late,1.0,1.0,1.0,False,True,False,False
+3,Hyundai IONIQ 5,277,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,278,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,279,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,280,late,0.25,0.25,0.25,False,True,False,False
+3,Hyundai IONIQ 5,281,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,282,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,283,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,284,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,285,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,286,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,287,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,288,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,289,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,290,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,291,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,292,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,293,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,294,late,0.25,0.25,0.25,False,True,False,False
+3,Hyundai IONIQ 5,295,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,296,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,297,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,298,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,299,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,300,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,301,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,302,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,303,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,304,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,305,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,306,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,307,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,308,late,0.25,0.25,0.25,False,True,False,False
+3,Hyundai IONIQ 5,309,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,310,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,311,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,312,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,313,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,314,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,315,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,316,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,317,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,318,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,319,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,320,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,321,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,322,late,0.25,0.25,0.25,False,True,False,False
+3,Hyundai IONIQ 5,323,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,324,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,325,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,326,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,327,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,328,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,329,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,330,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,331,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,332,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,333,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,334,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,335,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,336,late,0.25,0.25,0.25,False,True,False,False
+3,Hyundai IONIQ 5,337,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,338,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,339,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,340,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,341,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,342,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,343,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,344,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,345,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,346,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,347,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,348,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,349,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,350,late,0.25,0.25,0.25,False,False,True,False
+3,Hyundai IONIQ 5,351,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+3,Hyundai IONIQ 5,352,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,353,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,354,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,355,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,356,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,357,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,358,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,359,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,360,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,361,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,362,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,363,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,364,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,365,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,366,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,367,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,368,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,369,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,370,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,371,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,372,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,373,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,374,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,375,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,376,late,0.5,0.5,0.5,False,True,False,False
+3,Hyundai IONIQ 5,377,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,378,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,379,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,380,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,381,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,382,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,383,late,0.5,0.5,0.5,False,False,True,False
+3,Hyundai IONIQ 5,384,late,1.0,1.0,1.0,False,False,True,False
+3,Hyundai IONIQ 5,385,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,0,early,0.0208333333333333,0.0208333333333333,0.0208333333333333,False,False,True,False
+4,BMW 530e,1,early,0.0212765957446808,0.0212765957446808,0.0212765957446808,False,False,True,False
+4,BMW 530e,2,early,0.0217391304347826,0.0217391304347826,0.0217391304347826,False,False,True,False
+4,BMW 530e,3,early,0.0222222222222222,0.0222222222222222,0.0222222222222222,False,False,True,False
+4,BMW 530e,4,early,0.0227272727272727,0.0227272727272727,0.0227272727272727,False,False,True,False
+4,BMW 530e,5,early,0.0232558139534883,0.0232558139534883,0.0232558139534883,False,False,True,False
+4,BMW 530e,6,early,0.0238095238095238,0.0238095238095238,0.0238095238095238,False,False,True,False
+4,BMW 530e,7,early,0.024390243902439,0.024390243902439,0.024390243902439,False,False,True,False
+4,BMW 530e,8,early,0.025,0.025,0.025,False,False,True,False
+4,BMW 530e,9,early,0.0256410256410256,0.0256410256410256,0.0256410256410256,False,False,True,False
+4,BMW 530e,10,early,0.0263157894736842,0.0263157894736842,0.0263157894736842,False,False,True,False
+4,BMW 530e,11,early,0.027027027027027,0.027027027027027,0.027027027027027,False,False,True,False
+4,BMW 530e,12,early,0.0277777777777777,0.0277777777777777,0.0277777777777777,False,False,True,False
+4,BMW 530e,13,early,0.0285714285714285,0.0285714285714285,0.0285714285714285,False,False,True,False
+4,BMW 530e,14,early,0.0294117647058823,0.0294117647058823,0.0294117647058823,False,False,True,False
+4,BMW 530e,15,early,0.0303030303030303,0.0303030303030303,0.0303030303030303,False,False,True,False
+4,BMW 530e,16,early,0.03125,0.03125,0.03125,False,False,True,False
+4,BMW 530e,17,early,0.032258064516129,0.032258064516129,0.032258064516129,False,False,True,False
+4,BMW 530e,18,early,0.0333333333333333,0.0333333333333333,0.0333333333333333,False,False,True,False
+4,BMW 530e,19,early,0.0344827586206896,0.0344827586206896,0.0344827586206896,False,False,True,False
+4,BMW 530e,20,early,0.0357142857142857,0.0357142857142857,0.0357142857142857,False,False,True,False
+4,BMW 530e,21,early,0.037037037037037,0.037037037037037,0.037037037037037,False,False,True,False
+4,BMW 530e,22,early,0.0384615384615384,0.0384615384615384,0.0384615384615384,False,False,True,False
+4,BMW 530e,23,early,0.04,0.04,0.04,False,False,True,False
+4,BMW 530e,24,early,0.0416666666666666,0.0416666666666666,0.0416666666666666,False,False,True,False
+4,BMW 530e,25,early,0.0434782608695652,0.0434782608695652,0.0434782608695652,False,False,True,False
+4,BMW 530e,26,early,0.0454545454545454,0.0454545454545454,0.0454545454545454,False,False,True,False
+4,BMW 530e,27,early,0.0476190476190476,0.0476190476190476,0.0476190476190476,False,False,True,False
+4,BMW 530e,28,early,0.05,0.05,0.05,False,False,True,False
+4,BMW 530e,29,early,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+4,BMW 530e,30,early,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+4,BMW 530e,31,early,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+4,BMW 530e,32,early,0.0625,0.0625,0.0625,False,False,True,False
+4,BMW 530e,33,early,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+4,BMW 530e,34,early,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+4,BMW 530e,35,early,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+4,BMW 530e,36,early,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+4,BMW 530e,37,early,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+4,BMW 530e,38,early,0.1,0.1,0.1,False,False,True,False
+4,BMW 530e,39,early,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+4,BMW 530e,40,early,0.125,0.125,0.125,False,False,True,False
+4,BMW 530e,41,early,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+4,BMW 530e,42,early,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+4,BMW 530e,43,early,0.2,0.2,0.2,False,False,True,False
+4,BMW 530e,44,early,0.25,0.25,0.25,False,False,True,False
+4,BMW 530e,45,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+4,BMW 530e,46,early,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,47,early,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,48,early,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,49,early,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,50,early,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,51,early,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,52,early,1.0,1.0,1.0,True,False,False,False
+4,BMW 530e,53,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,54,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,55,middle,1.0,1.0,1.0,True,False,False,False
+4,BMW 530e,56,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,57,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,58,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,59,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,60,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,61,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,62,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,63,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,64,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,65,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,66,middle,0.25,0.25,0.25,False,False,True,False
+4,BMW 530e,67,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+4,BMW 530e,68,middle,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,69,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,70,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,71,middle,0.25,0.25,0.25,False,False,True,False
+4,BMW 530e,72,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+4,BMW 530e,73,middle,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,74,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,75,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,76,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,77,middle,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,78,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,79,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,80,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,81,middle,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,82,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,83,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,84,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+4,BMW 530e,85,middle,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,86,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,87,middle,0.25,0.25,0.25,False,False,True,False
+4,BMW 530e,88,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+4,BMW 530e,89,middle,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,90,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,91,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,92,middle,0.25,0.25,0.25,False,False,True,False
+4,BMW 530e,93,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+4,BMW 530e,94,middle,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,95,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,96,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,97,middle,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+4,BMW 530e,98,middle,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+4,BMW 530e,99,middle,0.2,0.2,0.2,False,False,True,False
+4,BMW 530e,100,middle,0.25,0.25,0.25,False,False,True,False
+4,BMW 530e,101,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+4,BMW 530e,102,middle,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,103,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,104,middle,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,105,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,106,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,107,late,1.0,1.0,1.0,False,True,False,False
+4,BMW 530e,108,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,109,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,110,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,111,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,112,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,113,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+4,BMW 530e,114,late,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,115,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,116,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,117,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,118,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,119,late,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,120,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,121,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,122,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,123,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,124,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,125,late,1.0,1.0,1.0,False,True,False,False
+4,BMW 530e,126,late,1.0,1.0,1.0,False,True,False,False
+4,BMW 530e,127,late,1.0,1.0,1.0,False,True,False,False
+4,BMW 530e,128,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,129,late,0.25,0.25,0.25,False,True,False,False
+4,BMW 530e,130,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+4,BMW 530e,131,late,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,132,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,133,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,134,late,0.25,0.25,0.25,False,True,False,False
+4,BMW 530e,135,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+4,BMW 530e,136,late,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,137,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,138,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,139,late,0.25,0.25,0.25,False,True,False,False
+4,BMW 530e,140,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+4,BMW 530e,141,late,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,142,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,143,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,144,late,0.25,0.25,0.25,False,False,True,False
+4,BMW 530e,145,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+4,BMW 530e,146,late,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,147,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,148,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,149,late,1.0,1.0,1.0,False,True,False,False
+4,BMW 530e,150,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,151,late,0.2,0.2,0.2,False,False,True,False
+4,BMW 530e,152,late,0.25,0.25,0.25,False,False,True,False
+4,BMW 530e,153,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+4,BMW 530e,154,late,0.5,0.5,0.5,False,False,True,False
+4,BMW 530e,155,late,1.0,1.0,1.0,False,False,True,False
+4,BMW 530e,156,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,0,early,0.027027027027027,0.027027027027027,0.027027027027027,False,False,True,False
+5,Chevrolet Volt,1,early,0.0277777777777777,0.0277777777777777,0.0277777777777777,False,False,True,False
+5,Chevrolet Volt,2,early,0.0285714285714285,0.0285714285714285,0.0285714285714285,False,False,True,False
+5,Chevrolet Volt,3,early,0.0294117647058823,0.0294117647058823,0.0294117647058823,False,False,True,False
+5,Chevrolet Volt,4,early,0.0303030303030303,0.0303030303030303,0.0303030303030303,False,False,True,False
+5,Chevrolet Volt,5,early,0.03125,0.03125,0.03125,False,False,True,False
+5,Chevrolet Volt,6,early,0.032258064516129,0.032258064516129,0.032258064516129,False,False,True,False
+5,Chevrolet Volt,7,early,0.0333333333333333,0.0333333333333333,0.0333333333333333,False,False,True,False
+5,Chevrolet Volt,8,early,0.0344827586206896,0.0344827586206896,0.0344827586206896,False,False,True,False
+5,Chevrolet Volt,9,early,0.0357142857142857,0.0357142857142857,0.0357142857142857,False,False,True,False
+5,Chevrolet Volt,10,early,0.037037037037037,0.037037037037037,0.037037037037037,False,False,True,False
+5,Chevrolet Volt,11,early,0.0384615384615384,0.0384615384615384,0.0384615384615384,False,False,True,False
+5,Chevrolet Volt,12,early,0.04,0.04,0.04,False,False,True,False
+5,Chevrolet Volt,13,early,0.0416666666666666,0.0416666666666666,0.0416666666666666,False,False,True,False
+5,Chevrolet Volt,14,early,0.0434782608695652,0.0434782608695652,0.0434782608695652,False,False,True,False
+5,Chevrolet Volt,15,early,0.0454545454545454,0.0454545454545454,0.0454545454545454,False,False,True,False
+5,Chevrolet Volt,16,early,0.0476190476190476,0.0476190476190476,0.0476190476190476,False,False,True,False
+5,Chevrolet Volt,17,early,0.05,0.05,0.05,False,False,True,False
+5,Chevrolet Volt,18,early,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+5,Chevrolet Volt,19,early,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+5,Chevrolet Volt,20,early,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+5,Chevrolet Volt,21,early,0.0625,0.0625,0.0625,False,False,True,False
+5,Chevrolet Volt,22,early,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+5,Chevrolet Volt,23,early,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+5,Chevrolet Volt,24,early,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+5,Chevrolet Volt,25,early,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+5,Chevrolet Volt,26,early,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+5,Chevrolet Volt,27,early,0.1,0.1,0.1,False,False,True,False
+5,Chevrolet Volt,28,early,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+5,Chevrolet Volt,29,early,0.125,0.125,0.125,False,False,True,False
+5,Chevrolet Volt,30,early,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+5,Chevrolet Volt,31,early,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+5,Chevrolet Volt,32,early,0.2,0.2,0.2,False,False,True,False
+5,Chevrolet Volt,33,early,0.25,0.25,0.25,False,False,True,False
+5,Chevrolet Volt,34,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+5,Chevrolet Volt,35,early,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,36,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,37,early,0.25,0.25,0.25,False,False,True,False
+5,Chevrolet Volt,38,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+5,Chevrolet Volt,39,early,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,40,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,41,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,42,early,1.0,1.0,1.0,True,False,False,False
+5,Chevrolet Volt,43,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,44,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,45,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,46,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,47,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,48,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,49,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,50,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,51,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,52,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,53,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,54,early,0.25,0.25,0.25,False,False,True,False
+5,Chevrolet Volt,55,early,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,56,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,57,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,58,middle,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,59,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,60,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,61,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,62,middle,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,63,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,64,middle,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,65,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,66,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,67,middle,0.25,0.25,0.25,False,False,True,False
+5,Chevrolet Volt,68,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,69,middle,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,70,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,71,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,72,middle,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,73,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,74,middle,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,75,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,76,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,77,middle,0.125,0.125,0.125,False,False,True,False
+5,Chevrolet Volt,78,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,79,middle,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,80,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,81,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,82,middle,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+5,Chevrolet Volt,83,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,84,middle,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,85,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,86,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,87,middle,0.25,0.25,0.25,False,False,True,False
+5,Chevrolet Volt,88,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,89,middle,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,90,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,91,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,92,middle,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,93,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,94,middle,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,95,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,96,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,97,middle,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,98,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,99,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,100,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,101,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,102,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,103,middle,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,104,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,105,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,106,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,107,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,108,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,109,middle,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,110,middle,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,111,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,112,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,113,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,114,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,115,late,0.025,0.025,0.025,False,False,True,False
+5,Chevrolet Volt,116,late,0.25,0.25,0.25,False,False,True,False
+5,Chevrolet Volt,117,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+5,Chevrolet Volt,118,late,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,119,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,120,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,121,late,0.0285714285714285,0.0285714285714285,0.0285714285714285,False,False,True,False
+5,Chevrolet Volt,122,late,0.25,0.25,0.25,False,False,True,False
+5,Chevrolet Volt,123,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+5,Chevrolet Volt,124,late,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,125,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,126,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,127,late,0.0333333333333333,0.0333333333333333,0.0333333333333333,False,False,True,False
+5,Chevrolet Volt,128,late,0.25,0.25,0.25,False,False,True,False
+5,Chevrolet Volt,129,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+5,Chevrolet Volt,130,late,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,131,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,132,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,133,late,0.04,0.04,0.04,False,False,True,False
+5,Chevrolet Volt,134,late,0.25,0.25,0.25,False,False,True,False
+5,Chevrolet Volt,135,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+5,Chevrolet Volt,136,late,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,137,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,138,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,139,late,0.05,0.05,0.05,False,False,True,False
+5,Chevrolet Volt,140,late,0.25,0.25,0.25,False,False,True,False
+5,Chevrolet Volt,141,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+5,Chevrolet Volt,142,late,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,143,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,144,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,145,late,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+5,Chevrolet Volt,146,late,0.25,0.25,0.25,False,False,True,False
+5,Chevrolet Volt,147,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+5,Chevrolet Volt,148,late,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,149,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,150,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,151,late,0.1,0.1,0.1,False,False,True,False
+5,Chevrolet Volt,152,late,0.25,0.25,0.25,False,False,True,False
+5,Chevrolet Volt,153,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+5,Chevrolet Volt,154,late,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,155,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,156,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,157,late,0.2,0.2,0.2,False,False,True,False
+5,Chevrolet Volt,158,late,0.25,0.25,0.25,False,False,True,False
+5,Chevrolet Volt,159,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+5,Chevrolet Volt,160,late,0.5,0.5,0.5,False,False,True,False
+5,Chevrolet Volt,161,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,162,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,163,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,164,late,1.0,1.0,1.0,False,False,True,False
+5,Chevrolet Volt,165,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,0,early,0.0169491525423728,0.0169491525423728,0.0169491525423728,False,False,True,False
+6,Volvo EX30,1,early,0.0172413793103448,0.0172413793103448,0.0172413793103448,False,False,True,False
+6,Volvo EX30,2,early,0.0175438596491228,0.0175438596491228,0.0175438596491228,False,False,True,False
+6,Volvo EX30,3,early,0.0178571428571428,0.0178571428571428,0.0178571428571428,False,False,True,False
+6,Volvo EX30,4,early,0.0181818181818181,0.0181818181818181,0.0181818181818181,False,False,True,False
+6,Volvo EX30,5,early,0.0185185185185185,0.0185185185185185,0.0185185185185185,False,False,True,False
+6,Volvo EX30,6,early,0.0188679245283018,0.0188679245283018,0.0188679245283018,False,False,True,False
+6,Volvo EX30,7,early,0.0192307692307692,0.0192307692307692,0.0192307692307692,False,False,True,False
+6,Volvo EX30,8,early,0.0196078431372549,0.0196078431372549,0.0196078431372549,False,False,True,False
+6,Volvo EX30,9,early,0.02,0.02,0.02,False,False,True,False
+6,Volvo EX30,10,early,0.0204081632653061,0.0204081632653061,0.0204081632653061,False,False,True,False
+6,Volvo EX30,11,early,0.0208333333333333,0.0208333333333333,0.0208333333333333,False,False,True,False
+6,Volvo EX30,12,early,0.0212765957446808,0.0212765957446808,0.0212765957446808,False,False,True,False
+6,Volvo EX30,13,early,0.0217391304347826,0.0217391304347826,0.0217391304347826,False,False,True,False
+6,Volvo EX30,14,early,0.0222222222222222,0.0222222222222222,0.0222222222222222,False,False,True,False
+6,Volvo EX30,15,early,0.0227272727272727,0.0227272727272727,0.0227272727272727,False,False,True,False
+6,Volvo EX30,16,early,0.0232558139534883,0.0232558139534883,0.0232558139534883,False,False,True,False
+6,Volvo EX30,17,early,0.0238095238095238,0.0238095238095238,0.0238095238095238,False,False,True,False
+6,Volvo EX30,18,early,0.024390243902439,0.024390243902439,0.024390243902439,False,False,True,False
+6,Volvo EX30,19,early,0.025,0.025,0.025,False,False,True,False
+6,Volvo EX30,20,early,0.0256410256410256,0.0256410256410256,0.0256410256410256,False,False,True,False
+6,Volvo EX30,21,early,0.0263157894736842,0.0263157894736842,0.0263157894736842,False,False,True,False
+6,Volvo EX30,22,early,0.027027027027027,0.027027027027027,0.027027027027027,False,False,True,False
+6,Volvo EX30,23,early,0.0277777777777777,0.0277777777777777,0.0277777777777777,False,False,True,False
+6,Volvo EX30,24,early,0.0285714285714285,0.0285714285714285,0.0285714285714285,False,False,True,False
+6,Volvo EX30,25,early,0.0294117647058823,0.0294117647058823,0.0294117647058823,False,False,True,False
+6,Volvo EX30,26,early,0.0303030303030303,0.0303030303030303,0.0303030303030303,False,False,True,False
+6,Volvo EX30,27,early,0.03125,0.03125,0.03125,False,False,True,False
+6,Volvo EX30,28,early,0.032258064516129,0.032258064516129,0.032258064516129,False,False,True,False
+6,Volvo EX30,29,early,0.0333333333333333,0.0333333333333333,0.0333333333333333,False,False,True,False
+6,Volvo EX30,30,early,0.0344827586206896,0.0344827586206896,0.0344827586206896,False,False,True,False
+6,Volvo EX30,31,early,0.0357142857142857,0.0357142857142857,0.0357142857142857,False,False,True,False
+6,Volvo EX30,32,early,0.037037037037037,0.037037037037037,0.037037037037037,False,False,True,False
+6,Volvo EX30,33,early,0.0384615384615384,0.0384615384615384,0.0384615384615384,False,False,True,False
+6,Volvo EX30,34,early,0.04,0.04,0.04,False,False,True,False
+6,Volvo EX30,35,early,0.0416666666666666,0.0416666666666666,0.0416666666666666,False,False,True,False
+6,Volvo EX30,36,early,0.0434782608695652,0.0434782608695652,0.0434782608695652,False,False,True,False
+6,Volvo EX30,37,early,0.0454545454545454,0.0454545454545454,0.0454545454545454,False,False,True,False
+6,Volvo EX30,38,early,0.0476190476190476,0.0476190476190476,0.0476190476190476,False,False,True,False
+6,Volvo EX30,39,early,0.05,0.05,0.05,False,False,True,False
+6,Volvo EX30,40,early,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+6,Volvo EX30,41,early,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+6,Volvo EX30,42,early,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+6,Volvo EX30,43,early,0.0625,0.0625,0.0625,False,False,True,False
+6,Volvo EX30,44,early,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+6,Volvo EX30,45,early,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+6,Volvo EX30,46,early,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+6,Volvo EX30,47,early,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+6,Volvo EX30,48,early,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+6,Volvo EX30,49,early,0.1,0.1,0.1,False,False,True,False
+6,Volvo EX30,50,early,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+6,Volvo EX30,51,early,0.125,0.125,0.125,False,False,True,False
+6,Volvo EX30,52,early,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+6,Volvo EX30,53,early,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+6,Volvo EX30,54,early,0.2,0.2,0.2,False,False,True,False
+6,Volvo EX30,55,early,0.25,0.25,0.25,False,False,True,False
+6,Volvo EX30,56,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+6,Volvo EX30,57,early,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,58,early,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,59,early,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,60,early,0.2,0.2,0.2,False,False,True,False
+6,Volvo EX30,61,early,0.25,0.25,0.25,False,False,True,False
+6,Volvo EX30,62,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+6,Volvo EX30,63,early,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,64,early,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,65,early,0.25,0.25,0.25,False,False,True,False
+6,Volvo EX30,66,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+6,Volvo EX30,67,early,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,68,early,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,69,early,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,70,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,71,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,72,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,73,middle,0.2,0.2,0.2,False,False,True,False
+6,Volvo EX30,74,middle,0.25,0.25,0.25,False,False,True,False
+6,Volvo EX30,75,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+6,Volvo EX30,76,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,77,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,78,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,79,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,80,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,81,middle,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+6,Volvo EX30,82,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,83,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,84,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,85,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,86,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,87,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,88,middle,0.2,0.2,0.2,False,False,True,False
+6,Volvo EX30,89,middle,0.25,0.25,0.25,False,False,True,False
+6,Volvo EX30,90,middle,0.5,0.5,0.5,True,False,False,False
+6,Volvo EX30,91,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,92,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,93,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,94,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,95,middle,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+6,Volvo EX30,96,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,97,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,98,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,99,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+6,Volvo EX30,100,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,101,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,102,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,103,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+6,Volvo EX30,104,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,105,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,106,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,107,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+6,Volvo EX30,108,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,109,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,110,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,111,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,112,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,113,middle,0.0625,0.0625,0.0625,False,False,True,False
+6,Volvo EX30,114,middle,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+6,Volvo EX30,115,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,116,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,117,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,118,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,119,middle,0.25,0.25,0.25,False,False,True,False
+6,Volvo EX30,120,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,121,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,122,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,123,middle,1.0,1.0,1.0,False,True,False,False
+6,Volvo EX30,124,middle,1.0,1.0,1.0,False,True,False,False
+6,Volvo EX30,125,middle,1.0,1.0,1.0,False,True,False,False
+6,Volvo EX30,126,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,127,middle,1.0,1.0,1.0,False,True,False,False
+6,Volvo EX30,128,middle,1.0,1.0,1.0,False,True,False,False
+6,Volvo EX30,129,middle,1.0,1.0,1.0,False,True,False,False
+6,Volvo EX30,130,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,131,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+6,Volvo EX30,132,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,133,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,134,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,135,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,136,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,137,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,138,middle,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,139,middle,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,140,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,141,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,142,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,143,late,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,144,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,145,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,146,late,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+6,Volvo EX30,147,late,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+6,Volvo EX30,148,late,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+6,Volvo EX30,149,late,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+6,Volvo EX30,150,late,0.1,0.1,0.1,False,False,True,False
+6,Volvo EX30,151,late,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+6,Volvo EX30,152,late,0.125,0.125,0.125,False,False,True,False
+6,Volvo EX30,153,late,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+6,Volvo EX30,154,late,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+6,Volvo EX30,155,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,156,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,157,late,1.0,1.0,1.0,False,True,False,False
+6,Volvo EX30,158,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,159,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,160,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,161,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,162,late,1.0,1.0,1.0,False,True,False,False
+6,Volvo EX30,163,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,164,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,165,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,166,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,167,late,0.25,0.25,0.25,False,False,True,False
+6,Volvo EX30,168,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+6,Volvo EX30,169,late,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,170,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,171,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,172,late,0.5,0.5,0.5,False,True,False,False
+6,Volvo EX30,173,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,174,late,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,175,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,176,late,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+6,Volvo EX30,177,late,0.2,0.2,0.2,False,False,True,False
+6,Volvo EX30,178,late,0.25,0.25,0.25,False,False,True,False
+6,Volvo EX30,179,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+6,Volvo EX30,180,late,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,181,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,182,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,183,late,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+6,Volvo EX30,184,late,0.2,0.2,0.2,False,False,True,False
+6,Volvo EX30,185,late,0.25,0.25,0.25,False,False,True,False
+6,Volvo EX30,186,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+6,Volvo EX30,187,late,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,188,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,189,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,190,late,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,191,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,192,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,193,late,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,194,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,195,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,196,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,197,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,198,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,199,late,0.2,0.2,0.2,False,False,True,False
+6,Volvo EX30,200,late,0.25,0.25,0.25,False,False,True,False
+6,Volvo EX30,201,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+6,Volvo EX30,202,late,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,203,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,204,late,0.2,0.2,0.2,False,False,True,False
+6,Volvo EX30,205,late,0.25,0.25,0.25,False,False,True,False
+6,Volvo EX30,206,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+6,Volvo EX30,207,late,0.5,0.5,0.5,False,False,True,False
+6,Volvo EX30,208,late,1.0,1.0,1.0,False,False,True,False
+6,Volvo EX30,209,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,0,early,0.0256410256410256,0.0256410256410256,0.0256410256410256,False,False,True,False
+7,BMW 330e,1,early,0.0263157894736842,0.0263157894736842,0.0263157894736842,False,False,True,False
+7,BMW 330e,2,early,0.027027027027027,0.027027027027027,0.027027027027027,False,False,True,False
+7,BMW 330e,3,early,0.0277777777777777,0.0277777777777777,0.0277777777777777,False,False,True,False
+7,BMW 330e,4,early,0.0285714285714285,0.0285714285714285,0.0285714285714285,False,False,True,False
+7,BMW 330e,5,early,0.0294117647058823,0.0294117647058823,0.0294117647058823,False,False,True,False
+7,BMW 330e,6,early,0.0303030303030303,0.0303030303030303,0.0303030303030303,False,False,True,False
+7,BMW 330e,7,early,0.03125,0.03125,0.03125,False,False,True,False
+7,BMW 330e,8,early,0.032258064516129,0.032258064516129,0.032258064516129,False,False,True,False
+7,BMW 330e,9,early,0.0333333333333333,0.0333333333333333,0.0333333333333333,False,False,True,False
+7,BMW 330e,10,early,0.0344827586206896,0.0344827586206896,0.0344827586206896,False,False,True,False
+7,BMW 330e,11,early,0.0357142857142857,0.0357142857142857,0.0357142857142857,False,False,True,False
+7,BMW 330e,12,early,0.037037037037037,0.037037037037037,0.037037037037037,False,False,True,False
+7,BMW 330e,13,early,0.0384615384615384,0.0384615384615384,0.0384615384615384,False,False,True,False
+7,BMW 330e,14,early,0.04,0.04,0.04,False,False,True,False
+7,BMW 330e,15,early,0.0416666666666666,0.0416666666666666,0.0416666666666666,False,False,True,False
+7,BMW 330e,16,early,0.0434782608695652,0.0434782608695652,0.0434782608695652,False,False,True,False
+7,BMW 330e,17,early,0.0454545454545454,0.0454545454545454,0.0454545454545454,False,False,True,False
+7,BMW 330e,18,early,0.0476190476190476,0.0476190476190476,0.0476190476190476,False,False,True,False
+7,BMW 330e,19,early,0.05,0.05,0.05,False,False,True,False
+7,BMW 330e,20,early,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+7,BMW 330e,21,early,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+7,BMW 330e,22,early,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+7,BMW 330e,23,early,0.0625,0.0625,0.0625,False,False,True,False
+7,BMW 330e,24,early,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+7,BMW 330e,25,early,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+7,BMW 330e,26,early,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+7,BMW 330e,27,early,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+7,BMW 330e,28,early,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+7,BMW 330e,29,early,0.1,0.1,0.1,False,False,True,False
+7,BMW 330e,30,early,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+7,BMW 330e,31,early,0.125,0.125,0.125,False,False,True,False
+7,BMW 330e,32,early,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+7,BMW 330e,33,early,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+7,BMW 330e,34,early,0.2,0.2,0.2,False,False,True,False
+7,BMW 330e,35,early,0.25,0.25,0.25,False,False,True,False
+7,BMW 330e,36,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+7,BMW 330e,37,early,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,38,early,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,39,early,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,40,early,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,41,early,1.0,1.0,1.0,True,False,False,False
+7,BMW 330e,42,early,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,43,early,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,44,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,45,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,46,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,47,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,48,middle,1.0,1.0,1.0,False,True,False,False
+7,BMW 330e,49,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,50,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,51,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,52,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,53,middle,1.0,1.0,1.0,False,True,False,False
+7,BMW 330e,54,middle,1.0,1.0,1.0,False,True,False,False
+7,BMW 330e,55,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,56,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,57,middle,0.25,0.25,0.25,False,True,False,False
+7,BMW 330e,58,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+7,BMW 330e,59,middle,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,60,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,61,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,62,middle,0.25,0.25,0.25,False,True,False,False
+7,BMW 330e,63,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+7,BMW 330e,64,middle,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,65,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,66,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,67,middle,0.25,0.25,0.25,False,False,True,False
+7,BMW 330e,68,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+7,BMW 330e,69,middle,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,70,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,71,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,72,middle,0.25,0.25,0.25,False,False,True,False
+7,BMW 330e,73,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+7,BMW 330e,74,middle,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,75,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,76,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,77,middle,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,78,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,79,middle,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,80,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,81,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,82,middle,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,83,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,84,middle,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,85,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+7,BMW 330e,86,middle,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,87,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,88,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,89,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,90,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,91,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,92,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,93,late,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,94,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,95,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,96,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+7,BMW 330e,97,late,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,98,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,99,late,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+7,BMW 330e,100,late,0.2,0.2,0.2,False,False,True,False
+7,BMW 330e,101,late,0.25,0.25,0.25,False,False,True,False
+7,BMW 330e,102,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+7,BMW 330e,103,late,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,104,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,105,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,106,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,107,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,108,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,109,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,110,late,0.25,0.25,0.25,False,False,True,False
+7,BMW 330e,111,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+7,BMW 330e,112,late,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,113,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,114,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,115,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,116,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+7,BMW 330e,117,late,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,118,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,119,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,120,late,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+7,BMW 330e,121,late,0.125,0.125,0.125,False,False,True,False
+7,BMW 330e,122,late,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+7,BMW 330e,123,late,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+7,BMW 330e,124,late,0.2,0.2,0.2,False,False,True,False
+7,BMW 330e,125,late,0.25,0.25,0.25,False,False,True,False
+7,BMW 330e,126,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+7,BMW 330e,127,late,0.5,0.5,0.5,False,False,True,False
+7,BMW 330e,128,late,1.0,1.0,1.0,False,False,True,False
+7,BMW 330e,129,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,0,early,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+8,MG ZS,1,early,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+8,MG ZS,2,early,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+8,MG ZS,3,early,0.1,0.1,0.1,False,False,True,False
+8,MG ZS,4,early,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+8,MG ZS,5,early,0.125,0.125,0.125,False,False,True,False
+8,MG ZS,6,early,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+8,MG ZS,7,early,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+8,MG ZS,8,early,0.2,0.2,0.2,False,False,True,False
+8,MG ZS,9,early,0.25,0.25,0.25,False,False,True,False
+8,MG ZS,10,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,11,early,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,12,early,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,13,early,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,14,early,0.2,0.2,0.2,False,False,True,False
+8,MG ZS,15,early,0.25,0.25,0.25,False,False,True,False
+8,MG ZS,16,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,17,early,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,18,early,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,19,early,0.25,0.25,0.25,False,False,True,False
+8,MG ZS,20,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,21,early,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,22,early,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,23,early,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,24,early,0.0153846153846153,0.0153846153846153,0.0153846153846153,False,False,True,False
+8,MG ZS,25,early,0.015625,0.015625,0.015625,False,False,True,False
+8,MG ZS,26,early,0.0158730158730158,0.0158730158730158,0.0158730158730158,False,False,True,False
+8,MG ZS,27,early,0.0161290322580645,0.0161290322580645,0.0161290322580645,False,False,True,False
+8,MG ZS,28,early,0.0163934426229508,0.0163934426229508,0.0163934426229508,False,False,True,False
+8,MG ZS,29,early,0.0166666666666666,0.0166666666666666,0.0166666666666666,False,False,True,False
+8,MG ZS,30,early,0.0169491525423728,0.0169491525423728,0.0169491525423728,False,False,True,False
+8,MG ZS,31,early,0.0172413793103448,0.0172413793103448,0.0172413793103448,False,False,True,False
+8,MG ZS,32,early,0.0175438596491228,0.0175438596491228,0.0175438596491228,False,False,True,False
+8,MG ZS,33,early,0.0178571428571428,0.0178571428571428,0.0178571428571428,False,False,True,False
+8,MG ZS,34,early,0.0181818181818181,0.0181818181818181,0.0181818181818181,False,False,True,False
+8,MG ZS,35,early,0.0185185185185185,0.0185185185185185,0.0185185185185185,False,False,True,False
+8,MG ZS,36,early,0.0188679245283018,0.0188679245283018,0.0188679245283018,False,False,True,False
+8,MG ZS,37,early,0.0192307692307692,0.0192307692307692,0.0192307692307692,False,False,True,False
+8,MG ZS,38,early,0.0196078431372549,0.0196078431372549,0.0196078431372549,False,False,True,False
+8,MG ZS,39,early,0.02,0.02,0.02,False,False,True,False
+8,MG ZS,40,early,0.0204081632653061,0.0204081632653061,0.0204081632653061,False,False,True,False
+8,MG ZS,41,early,0.0208333333333333,0.0208333333333333,0.0208333333333333,False,False,True,False
+8,MG ZS,42,early,0.0212765957446808,0.0212765957446808,0.0212765957446808,False,False,True,False
+8,MG ZS,43,early,0.0217391304347826,0.0217391304347826,0.0217391304347826,False,False,True,False
+8,MG ZS,44,early,0.0222222222222222,0.0222222222222222,0.0222222222222222,False,False,True,False
+8,MG ZS,45,early,0.0227272727272727,0.0227272727272727,0.0227272727272727,False,False,True,False
+8,MG ZS,46,early,0.0232558139534883,0.0232558139534883,0.0232558139534883,False,False,True,False
+8,MG ZS,47,early,0.0238095238095238,0.0238095238095238,0.0238095238095238,False,False,True,False
+8,MG ZS,48,early,0.024390243902439,0.024390243902439,0.024390243902439,False,False,True,False
+8,MG ZS,49,early,0.025,0.025,0.025,False,False,True,False
+8,MG ZS,50,early,0.0256410256410256,0.0256410256410256,0.0256410256410256,False,False,True,False
+8,MG ZS,51,early,0.0263157894736842,0.0263157894736842,0.0263157894736842,False,False,True,False
+8,MG ZS,52,early,0.027027027027027,0.027027027027027,0.027027027027027,False,False,True,False
+8,MG ZS,53,early,0.0277777777777777,0.0277777777777777,0.0277777777777777,False,False,True,False
+8,MG ZS,54,early,0.0285714285714285,0.0285714285714285,0.0285714285714285,False,False,True,False
+8,MG ZS,55,early,0.0294117647058823,0.0294117647058823,0.0294117647058823,False,False,True,False
+8,MG ZS,56,early,0.0303030303030303,0.0303030303030303,0.0303030303030303,False,False,True,False
+8,MG ZS,57,early,0.03125,0.03125,0.03125,False,False,True,False
+8,MG ZS,58,early,0.032258064516129,0.032258064516129,0.032258064516129,False,False,True,False
+8,MG ZS,59,early,0.0333333333333333,0.0333333333333333,0.0333333333333333,False,False,True,False
+8,MG ZS,60,early,0.0344827586206896,0.0344827586206896,0.0344827586206896,False,False,True,False
+8,MG ZS,61,early,0.0357142857142857,0.0357142857142857,0.0357142857142857,False,False,True,False
+8,MG ZS,62,early,0.037037037037037,0.037037037037037,0.037037037037037,False,False,True,False
+8,MG ZS,63,early,0.0384615384615384,0.0384615384615384,0.0384615384615384,False,False,True,False
+8,MG ZS,64,early,0.04,0.04,0.04,False,False,True,False
+8,MG ZS,65,early,0.0416666666666666,0.0416666666666666,0.0416666666666666,False,False,True,False
+8,MG ZS,66,early,0.0434782608695652,0.0434782608695652,0.0434782608695652,False,False,True,False
+8,MG ZS,67,early,0.0454545454545454,0.0454545454545454,0.0454545454545454,False,False,True,False
+8,MG ZS,68,early,0.0476190476190476,0.0476190476190476,0.0476190476190476,False,False,True,False
+8,MG ZS,69,early,0.05,0.05,0.05,False,False,True,False
+8,MG ZS,70,early,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+8,MG ZS,71,early,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+8,MG ZS,72,early,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+8,MG ZS,73,early,0.0625,0.0625,0.0625,False,False,True,False
+8,MG ZS,74,early,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+8,MG ZS,75,early,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+8,MG ZS,76,early,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+8,MG ZS,77,early,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+8,MG ZS,78,early,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+8,MG ZS,79,early,0.1,0.1,0.1,False,False,True,False
+8,MG ZS,80,early,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+8,MG ZS,81,early,0.125,0.125,0.125,False,False,True,False
+8,MG ZS,82,early,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+8,MG ZS,83,early,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+8,MG ZS,84,early,0.2,0.2,0.2,False,False,True,False
+8,MG ZS,85,early,0.25,0.25,0.25,False,False,True,False
+8,MG ZS,86,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,87,early,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,88,early,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,89,early,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,90,early,0.2,0.2,0.2,False,False,True,False
+8,MG ZS,91,early,0.25,0.25,0.25,False,False,True,False
+8,MG ZS,92,early,0.2,0.2,0.2,False,False,True,False
+8,MG ZS,93,early,0.25,0.25,0.25,False,False,True,False
+8,MG ZS,94,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,95,early,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,96,early,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,97,early,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,98,early,0.25,0.25,0.25,False,False,True,False
+8,MG ZS,99,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,100,early,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,101,early,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,102,early,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,103,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,104,early,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,105,early,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,106,early,0.0277777777777777,0.0277777777777777,0.0277777777777777,False,False,True,False
+8,MG ZS,107,early,0.0285714285714285,0.0285714285714285,0.0285714285714285,False,False,True,False
+8,MG ZS,108,early,1.0,1.0,1.0,True,False,False,False
+8,MG ZS,109,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,110,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,111,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,112,middle,0.0294117647058823,0.0294117647058823,0.0294117647058823,False,False,True,False
+8,MG ZS,113,middle,0.0303030303030303,0.0303030303030303,0.0303030303030303,False,False,True,False
+8,MG ZS,114,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,115,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,116,middle,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,117,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,118,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,119,middle,0.03125,0.03125,0.03125,False,False,True,False
+8,MG ZS,120,middle,0.032258064516129,0.032258064516129,0.032258064516129,False,False,True,False
+8,MG ZS,121,middle,1.0,1.0,1.0,True,False,False,False
+8,MG ZS,122,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,123,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,124,middle,0.0333333333333333,0.0333333333333333,0.0333333333333333,False,False,True,False
+8,MG ZS,125,middle,0.0344827586206896,0.0344827586206896,0.0344827586206896,False,False,True,False
+8,MG ZS,126,middle,1.0,1.0,1.0,True,False,False,False
+8,MG ZS,127,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,128,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,129,middle,0.0357142857142857,0.0357142857142857,0.0357142857142857,False,False,True,False
+8,MG ZS,130,middle,0.037037037037037,0.037037037037037,0.037037037037037,False,False,True,False
+8,MG ZS,131,middle,1.0,1.0,1.0,True,False,False,False
+8,MG ZS,132,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,133,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,134,middle,0.0384615384615384,0.0384615384615384,0.0384615384615384,False,False,True,False
+8,MG ZS,135,middle,0.04,0.04,0.04,False,False,True,False
+8,MG ZS,136,middle,1.0,1.0,1.0,True,False,False,False
+8,MG ZS,137,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,138,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,139,middle,0.0416666666666666,0.0416666666666666,0.0416666666666666,False,False,True,False
+8,MG ZS,140,middle,0.0434782608695652,0.0434782608695652,0.0434782608695652,False,False,True,False
+8,MG ZS,141,middle,1.0,1.0,1.0,True,False,False,False
+8,MG ZS,142,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,143,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,144,middle,0.0454545454545454,0.0454545454545454,0.0454545454545454,False,False,True,False
+8,MG ZS,145,middle,0.0476190476190476,0.0476190476190476,0.0476190476190476,False,False,True,False
+8,MG ZS,146,middle,1.0,1.0,1.0,True,False,False,False
+8,MG ZS,147,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,148,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,149,middle,0.05,0.05,0.05,False,False,True,False
+8,MG ZS,150,middle,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+8,MG ZS,151,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,152,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,153,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,154,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,155,middle,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+8,MG ZS,156,middle,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+8,MG ZS,157,middle,1.0,1.0,1.0,True,False,False,False
+8,MG ZS,158,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,159,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,160,middle,0.0625,0.0625,0.0625,False,False,True,False
+8,MG ZS,161,middle,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+8,MG ZS,162,middle,1.0,1.0,1.0,True,False,False,False
+8,MG ZS,163,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,164,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,165,middle,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+8,MG ZS,166,middle,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+8,MG ZS,167,middle,1.0,1.0,1.0,True,False,False,False
+8,MG ZS,168,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,169,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,170,middle,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+8,MG ZS,171,middle,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+8,MG ZS,172,middle,1.0,1.0,1.0,True,False,False,False
+8,MG ZS,173,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,174,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,175,middle,0.1,0.1,0.1,False,False,True,False
+8,MG ZS,176,middle,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+8,MG ZS,177,middle,1.0,1.0,1.0,True,False,False,False
+8,MG ZS,178,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,179,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,180,middle,0.125,0.125,0.125,False,False,True,False
+8,MG ZS,181,middle,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+8,MG ZS,182,middle,1.0,1.0,1.0,True,False,False,False
+8,MG ZS,183,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,184,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,185,middle,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+8,MG ZS,186,middle,0.2,0.2,0.2,False,False,True,False
+8,MG ZS,187,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,188,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,189,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,190,middle,0.25,0.25,0.25,False,False,True,False
+8,MG ZS,191,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,192,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,193,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,194,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,195,middle,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,196,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,197,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,198,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,199,middle,1.0,1.0,1.0,False,True,False,False
+8,MG ZS,200,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,201,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,202,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,203,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,204,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,205,middle,1.0,1.0,1.0,False,True,False,False
+8,MG ZS,206,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,207,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,208,middle,1.0,1.0,1.0,False,True,False,False
+8,MG ZS,209,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,210,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,211,middle,1.0,1.0,1.0,False,True,False,False
+8,MG ZS,212,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,213,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,214,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,215,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,216,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,217,middle,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,218,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,219,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,220,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,221,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,222,late,1.0,1.0,1.0,False,True,False,False
+8,MG ZS,223,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,224,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,225,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,226,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,227,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,228,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,229,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,230,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,231,late,1.0,1.0,1.0,False,True,False,False
+8,MG ZS,232,late,1.0,1.0,1.0,False,True,False,False
+8,MG ZS,233,late,1.0,1.0,1.0,False,True,False,False
+8,MG ZS,234,late,1.0,1.0,1.0,False,True,False,False
+8,MG ZS,235,late,1.0,1.0,1.0,False,True,False,False
+8,MG ZS,236,late,1.0,1.0,1.0,False,True,False,False
+8,MG ZS,237,late,1.0,1.0,1.0,False,True,False,False
+8,MG ZS,238,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,239,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,240,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,241,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,242,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,243,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,244,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,245,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,246,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,247,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,248,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,249,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,250,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,251,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,252,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,253,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,254,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,255,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,256,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,257,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,258,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,259,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,260,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,261,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,262,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,263,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,264,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,265,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,266,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,267,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,268,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,269,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,270,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,271,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,272,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,273,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,274,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,275,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,276,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,277,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,278,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,279,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,280,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,281,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,282,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,283,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,284,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,285,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,286,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,287,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,288,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,289,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,290,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,291,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,292,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,293,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,294,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,295,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,296,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,297,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,298,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,299,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,300,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,301,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,302,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,303,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,304,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,305,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,306,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,307,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,308,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,309,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,310,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,311,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,312,late,0.25,0.25,0.25,False,True,False,False
+8,MG ZS,313,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,314,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,315,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,316,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,317,late,0.25,0.25,0.25,False,False,True,False
+8,MG ZS,318,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,319,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,320,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,321,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,322,late,0.25,0.25,0.25,False,False,True,False
+8,MG ZS,323,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+8,MG ZS,324,late,0.5,0.5,0.5,False,False,True,False
+8,MG ZS,325,late,1.0,1.0,1.0,False,False,True,False
+8,MG ZS,326,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,0,early,0.0303030303030303,0.0303030303030303,0.0303030303030303,False,False,True,False
+9,Mitsubishi Outlander,1,early,0.03125,0.03125,0.03125,False,False,True,False
+9,Mitsubishi Outlander,2,early,0.032258064516129,0.032258064516129,0.032258064516129,False,False,True,False
+9,Mitsubishi Outlander,3,early,0.0333333333333333,0.0333333333333333,0.0333333333333333,False,False,True,False
+9,Mitsubishi Outlander,4,early,0.0344827586206896,0.0344827586206896,0.0344827586206896,False,False,True,False
+9,Mitsubishi Outlander,5,early,0.0357142857142857,0.0357142857142857,0.0357142857142857,False,False,True,False
+9,Mitsubishi Outlander,6,early,0.037037037037037,0.037037037037037,0.037037037037037,False,False,True,False
+9,Mitsubishi Outlander,7,early,0.0384615384615384,0.0384615384615384,0.0384615384615384,False,False,True,False
+9,Mitsubishi Outlander,8,early,0.04,0.04,0.04,False,False,True,False
+9,Mitsubishi Outlander,9,early,0.0416666666666666,0.0416666666666666,0.0416666666666666,False,False,True,False
+9,Mitsubishi Outlander,10,early,0.0434782608695652,0.0434782608695652,0.0434782608695652,False,False,True,False
+9,Mitsubishi Outlander,11,early,0.0454545454545454,0.0454545454545454,0.0454545454545454,False,False,True,False
+9,Mitsubishi Outlander,12,early,0.0476190476190476,0.0476190476190476,0.0476190476190476,False,False,True,False
+9,Mitsubishi Outlander,13,early,0.05,0.05,0.05,False,False,True,False
+9,Mitsubishi Outlander,14,early,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+9,Mitsubishi Outlander,15,early,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+9,Mitsubishi Outlander,16,early,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+9,Mitsubishi Outlander,17,early,0.0625,0.0625,0.0625,False,False,True,False
+9,Mitsubishi Outlander,18,early,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+9,Mitsubishi Outlander,19,early,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+9,Mitsubishi Outlander,20,early,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+9,Mitsubishi Outlander,21,early,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+9,Mitsubishi Outlander,22,early,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+9,Mitsubishi Outlander,23,early,0.1,0.1,0.1,False,False,True,False
+9,Mitsubishi Outlander,24,early,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+9,Mitsubishi Outlander,25,early,0.125,0.125,0.125,False,False,True,False
+9,Mitsubishi Outlander,26,early,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+9,Mitsubishi Outlander,27,early,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+9,Mitsubishi Outlander,28,early,0.2,0.2,0.2,False,False,True,False
+9,Mitsubishi Outlander,29,early,0.25,0.25,0.25,False,False,True,False
+9,Mitsubishi Outlander,30,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,31,early,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,32,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,33,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,34,early,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,35,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,36,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,37,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,38,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,39,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,40,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,41,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,42,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,43,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,44,early,0.25,0.25,0.25,False,False,True,False
+9,Mitsubishi Outlander,45,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,46,early,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,47,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,48,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,49,early,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,50,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,51,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,52,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,53,early,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,54,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,55,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,56,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,57,early,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,58,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,59,early,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,60,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,61,middle,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,62,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,63,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,64,middle,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,65,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,66,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,67,middle,0.25,0.25,0.25,False,False,True,False
+9,Mitsubishi Outlander,68,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,69,middle,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,70,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,71,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,72,middle,0.05,0.05,0.05,False,False,True,False
+9,Mitsubishi Outlander,73,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,74,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,75,middle,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,76,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,77,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,78,middle,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+9,Mitsubishi Outlander,79,middle,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+9,Mitsubishi Outlander,80,middle,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+9,Mitsubishi Outlander,81,middle,0.0625,0.0625,0.0625,False,False,True,False
+9,Mitsubishi Outlander,82,middle,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+9,Mitsubishi Outlander,83,middle,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+9,Mitsubishi Outlander,84,middle,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+9,Mitsubishi Outlander,85,middle,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+9,Mitsubishi Outlander,86,middle,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+9,Mitsubishi Outlander,87,middle,0.1,0.1,0.1,False,False,True,False
+9,Mitsubishi Outlander,88,middle,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+9,Mitsubishi Outlander,89,middle,0.125,0.125,0.125,False,False,True,False
+9,Mitsubishi Outlander,90,middle,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+9,Mitsubishi Outlander,91,middle,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+9,Mitsubishi Outlander,92,middle,0.2,0.2,0.2,False,False,True,False
+9,Mitsubishi Outlander,93,middle,0.25,0.25,0.25,False,False,True,False
+9,Mitsubishi Outlander,94,middle,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,95,middle,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,96,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,97,middle,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,98,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,99,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,100,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,101,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,102,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,103,middle,1.0,1.0,1.0,False,True,False,False
+9,Mitsubishi Outlander,104,middle,1.0,1.0,1.0,False,True,False,False
+9,Mitsubishi Outlander,105,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,106,middle,0.5,0.5,0.5,False,True,False,False
+9,Mitsubishi Outlander,107,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,108,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,109,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,110,middle,0.5,0.5,0.5,True,False,False,False
+9,Mitsubishi Outlander,111,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,112,middle,1.0,1.0,1.0,True,False,False,False
+9,Mitsubishi Outlander,113,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,114,middle,0.5,0.5,0.5,False,True,False,False
+9,Mitsubishi Outlander,115,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,116,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,117,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,118,middle,0.5,0.5,0.5,False,True,False,False
+9,Mitsubishi Outlander,119,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,120,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,121,middle,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,122,late,1.0,1.0,1.0,False,True,False,False
+9,Mitsubishi Outlander,123,late,1.0,1.0,1.0,False,True,False,False
+9,Mitsubishi Outlander,124,late,1.0,1.0,1.0,False,True,False,False
+9,Mitsubishi Outlander,125,late,1.0,1.0,1.0,False,True,False,False
+9,Mitsubishi Outlander,126,late,1.0,1.0,1.0,False,True,False,False
+9,Mitsubishi Outlander,127,late,1.0,1.0,1.0,False,True,False,False
+9,Mitsubishi Outlander,128,late,1.0,1.0,1.0,False,True,False,False
+9,Mitsubishi Outlander,129,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,130,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,131,late,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,132,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,133,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,134,late,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,135,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,136,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,137,late,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,138,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,139,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,140,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,141,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,142,late,0.25,0.25,0.25,False,True,False,False
+9,Mitsubishi Outlander,143,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,144,late,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,145,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,146,late,0.25,0.25,0.25,False,True,False,False
+9,Mitsubishi Outlander,147,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,148,late,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,149,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,150,late,0.25,0.25,0.25,False,True,False,False
+9,Mitsubishi Outlander,151,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,152,late,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,153,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,154,late,0.25,0.25,0.25,False,True,False,False
+9,Mitsubishi Outlander,155,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,156,late,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,157,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,158,late,0.25,0.25,0.25,False,False,True,False
+9,Mitsubishi Outlander,159,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+9,Mitsubishi Outlander,160,late,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,161,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,162,late,0.5,0.5,0.5,False,True,False,False
+9,Mitsubishi Outlander,163,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,164,late,0.5,0.5,0.5,False,True,False,False
+9,Mitsubishi Outlander,165,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,166,late,0.5,0.5,0.5,False,True,False,False
+9,Mitsubishi Outlander,167,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,168,late,0.5,0.5,0.5,False,True,False,False
+9,Mitsubishi Outlander,169,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,170,late,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,171,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,172,late,1.0,1.0,1.0,False,True,False,False
+9,Mitsubishi Outlander,173,late,1.0,1.0,1.0,False,True,False,False
+9,Mitsubishi Outlander,174,late,1.0,1.0,1.0,False,True,False,False
+9,Mitsubishi Outlander,175,late,1.0,1.0,1.0,False,True,False,False
+9,Mitsubishi Outlander,176,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,177,late,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,178,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,179,late,0.5,0.5,0.5,False,False,True,False
+9,Mitsubishi Outlander,180,late,1.0,1.0,1.0,False,False,True,False
+9,Mitsubishi Outlander,181,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,0,early,0.0169491525423728,0.0169491525423728,0.0169491525423728,False,False,True,False
+10,BMW i3,1,early,0.0172413793103448,0.0172413793103448,0.0172413793103448,False,False,True,False
+10,BMW i3,2,early,0.0175438596491228,0.0175438596491228,0.0175438596491228,False,False,True,False
+10,BMW i3,3,early,0.0178571428571428,0.0178571428571428,0.0178571428571428,False,False,True,False
+10,BMW i3,4,early,0.0181818181818181,0.0181818181818181,0.0181818181818181,False,False,True,False
+10,BMW i3,5,early,0.0185185185185185,0.0185185185185185,0.0185185185185185,False,False,True,False
+10,BMW i3,6,early,0.0188679245283018,0.0188679245283018,0.0188679245283018,False,False,True,False
+10,BMW i3,7,early,0.0192307692307692,0.0192307692307692,0.0192307692307692,False,False,True,False
+10,BMW i3,8,early,0.0196078431372549,0.0196078431372549,0.0196078431372549,False,False,True,False
+10,BMW i3,9,early,0.02,0.02,0.02,False,False,True,False
+10,BMW i3,10,early,0.0204081632653061,0.0204081632653061,0.0204081632653061,False,False,True,False
+10,BMW i3,11,early,0.0208333333333333,0.0208333333333333,0.0208333333333333,False,False,True,False
+10,BMW i3,12,early,0.0212765957446808,0.0212765957446808,0.0212765957446808,False,False,True,False
+10,BMW i3,13,early,0.0217391304347826,0.0217391304347826,0.0217391304347826,False,False,True,False
+10,BMW i3,14,early,0.0222222222222222,0.0222222222222222,0.0222222222222222,False,False,True,False
+10,BMW i3,15,early,0.0227272727272727,0.0227272727272727,0.0227272727272727,False,False,True,False
+10,BMW i3,16,early,0.0232558139534883,0.0232558139534883,0.0232558139534883,False,False,True,False
+10,BMW i3,17,early,0.0238095238095238,0.0238095238095238,0.0238095238095238,False,False,True,False
+10,BMW i3,18,early,0.024390243902439,0.024390243902439,0.024390243902439,False,False,True,False
+10,BMW i3,19,early,0.025,0.025,0.025,False,False,True,False
+10,BMW i3,20,early,0.0256410256410256,0.0256410256410256,0.0256410256410256,False,False,True,False
+10,BMW i3,21,early,0.0263157894736842,0.0263157894736842,0.0263157894736842,False,False,True,False
+10,BMW i3,22,early,0.027027027027027,0.027027027027027,0.027027027027027,False,False,True,False
+10,BMW i3,23,early,0.0277777777777777,0.0277777777777777,0.0277777777777777,False,False,True,False
+10,BMW i3,24,early,0.0285714285714285,0.0285714285714285,0.0285714285714285,False,False,True,False
+10,BMW i3,25,early,0.0294117647058823,0.0294117647058823,0.0294117647058823,False,False,True,False
+10,BMW i3,26,early,0.0303030303030303,0.0303030303030303,0.0303030303030303,False,False,True,False
+10,BMW i3,27,early,0.03125,0.03125,0.03125,False,False,True,False
+10,BMW i3,28,early,0.032258064516129,0.032258064516129,0.032258064516129,False,False,True,False
+10,BMW i3,29,early,0.0333333333333333,0.0333333333333333,0.0333333333333333,False,False,True,False
+10,BMW i3,30,early,0.0344827586206896,0.0344827586206896,0.0344827586206896,False,False,True,False
+10,BMW i3,31,early,0.0357142857142857,0.0357142857142857,0.0357142857142857,False,False,True,False
+10,BMW i3,32,early,0.037037037037037,0.037037037037037,0.037037037037037,False,False,True,False
+10,BMW i3,33,early,0.0384615384615384,0.0384615384615384,0.0384615384615384,False,False,True,False
+10,BMW i3,34,early,0.04,0.04,0.04,False,False,True,False
+10,BMW i3,35,early,0.0416666666666666,0.0416666666666666,0.0416666666666666,False,False,True,False
+10,BMW i3,36,early,0.0434782608695652,0.0434782608695652,0.0434782608695652,False,False,True,False
+10,BMW i3,37,early,0.0454545454545454,0.0454545454545454,0.0454545454545454,False,False,True,False
+10,BMW i3,38,early,0.0476190476190476,0.0476190476190476,0.0476190476190476,False,False,True,False
+10,BMW i3,39,early,0.05,0.05,0.05,False,False,True,False
+10,BMW i3,40,early,0.0526315789473684,0.0526315789473684,0.0526315789473684,False,False,True,False
+10,BMW i3,41,early,0.0555555555555555,0.0555555555555555,0.0555555555555555,False,False,True,False
+10,BMW i3,42,early,0.0588235294117647,0.0588235294117647,0.0588235294117647,False,False,True,False
+10,BMW i3,43,early,0.0625,0.0625,0.0625,False,False,True,False
+10,BMW i3,44,early,0.0666666666666666,0.0666666666666666,0.0666666666666666,False,False,True,False
+10,BMW i3,45,early,0.0714285714285714,0.0714285714285714,0.0714285714285714,False,False,True,False
+10,BMW i3,46,early,0.0769230769230769,0.0769230769230769,0.0769230769230769,False,False,True,False
+10,BMW i3,47,early,0.0833333333333333,0.0833333333333333,0.0833333333333333,False,False,True,False
+10,BMW i3,48,early,0.0909090909090909,0.0909090909090909,0.0909090909090909,False,False,True,False
+10,BMW i3,49,early,0.1,0.1,0.1,False,False,True,False
+10,BMW i3,50,early,0.1111111111111111,0.1111111111111111,0.1111111111111111,False,False,True,False
+10,BMW i3,51,early,0.125,0.125,0.125,False,False,True,False
+10,BMW i3,52,early,0.1428571428571428,0.1428571428571428,0.1428571428571428,False,False,True,False
+10,BMW i3,53,early,0.1666666666666666,0.1666666666666666,0.1666666666666666,False,False,True,False
+10,BMW i3,54,early,0.2,0.2,0.2,False,False,True,False
+10,BMW i3,55,early,0.25,0.25,0.25,False,False,True,False
+10,BMW i3,56,early,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+10,BMW i3,57,early,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,58,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,59,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,60,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,61,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,62,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,63,middle,1.0,1.0,1.0,True,False,False,False
+10,BMW i3,64,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,65,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,66,middle,1.0,1.0,1.0,True,False,False,False
+10,BMW i3,67,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,68,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,69,middle,1.0,1.0,1.0,True,False,False,False
+10,BMW i3,70,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,71,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,72,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,73,middle,1.0,1.0,1.0,True,False,False,False
+10,BMW i3,74,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,75,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,76,middle,1.0,1.0,1.0,True,False,False,False
+10,BMW i3,77,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,78,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,79,middle,1.0,1.0,1.0,True,False,False,False
+10,BMW i3,80,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,81,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,82,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,83,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,84,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,85,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,86,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,87,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,88,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,89,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,90,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,91,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,92,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,93,middle,0.5,0.5,0.5,False,True,False,False
+10,BMW i3,94,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,95,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,96,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,97,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,98,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,99,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,100,middle,0.5,0.5,0.5,False,True,False,False
+10,BMW i3,101,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,102,middle,0.5,0.5,0.5,False,True,False,False
+10,BMW i3,103,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,104,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,105,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,106,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,107,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,108,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,109,middle,0.5,0.5,0.5,False,True,False,False
+10,BMW i3,110,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,111,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,112,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,113,middle,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,114,middle,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,115,late,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,116,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,117,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,118,late,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,119,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,120,late,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,121,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,122,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,123,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,124,late,1.0,1.0,1.0,False,True,False,False
+10,BMW i3,125,late,1.0,1.0,1.0,False,True,False,False
+10,BMW i3,126,late,1.0,1.0,1.0,False,True,False,False
+10,BMW i3,127,late,1.0,1.0,1.0,False,True,False,False
+10,BMW i3,128,late,1.0,1.0,1.0,False,True,False,False
+10,BMW i3,129,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,130,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,131,late,0.25,0.25,0.25,False,False,True,False
+10,BMW i3,132,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+10,BMW i3,133,late,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,134,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,135,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,136,late,0.25,0.25,0.25,False,True,False,False
+10,BMW i3,137,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+10,BMW i3,138,late,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,139,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,140,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,141,late,0.25,0.25,0.25,False,True,False,False
+10,BMW i3,142,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+10,BMW i3,143,late,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,144,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,145,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,146,late,0.25,0.25,0.25,False,True,False,False
+10,BMW i3,147,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+10,BMW i3,148,late,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,149,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,150,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,151,late,0.25,0.25,0.25,False,True,False,False
+10,BMW i3,152,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+10,BMW i3,153,late,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,154,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,155,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,156,late,0.25,0.25,0.25,False,True,False,False
+10,BMW i3,157,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+10,BMW i3,158,late,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,159,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,160,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,161,late,0.25,0.25,0.25,False,False,True,False
+10,BMW i3,162,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+10,BMW i3,163,late,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,164,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,165,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,166,late,0.25,0.25,0.25,False,False,True,False
+10,BMW i3,167,late,0.3333333333333333,0.3333333333333333,0.3333333333333333,False,False,True,False
+10,BMW i3,168,late,0.5,0.5,0.5,False,False,True,False
+10,BMW i3,169,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,170,late,1.0,1.0,1.0,False,False,True,False
+10,BMW i3,171,late,1.0,1.0,1.0,False,False,True,False

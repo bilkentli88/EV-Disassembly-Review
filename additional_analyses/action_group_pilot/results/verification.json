@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "fresh_checkpoints": 72,
+  "evaluation_records": 180,
+  "unique_score_exports": 90,
+  "unique_state_rows": 18378,
+  "maximum_metric_reconstruction_error": 1.6653345369377348e-16,
+  "checkpoints_rerun": [
+    "product_product01_17_ReferenceOrder",
+    "manufacturer_BMW_43_RecordedActionGroup"
+  ]
+}

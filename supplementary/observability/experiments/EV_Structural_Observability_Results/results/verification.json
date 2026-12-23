@@ -1,0 +1,12 @@
+{
+  "dataset_hashes": "all four matched E10 protocol",
+  "states": 2271,
+  "products": 10,
+  "original_aggregate_bounds": "matched within 5e-9 in proportion units",
+  "original_per_product_bounds": "all 20 frozen and dynamic entries matched to published 2 decimals",
+  "nested_target_class_checks": "passed for all states",
+  "recorded_group_invariance": "passed for all states",
+  "original_saved_state_rows": "not compared; repository clone unavailable in runtime",
+  "implementation": "independent reconstruction using original public feature definitions; original WL helper reused",
+  "metric": "ideal per-query target class first, uniform tie-breaking; not achievable accuracy"
+}

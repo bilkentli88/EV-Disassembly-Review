@@ -1,0 +1,94 @@
+1 Fiat 500e
+2 Chevrolet Spark
+3 Hyundai IONIQ 5
+4 BMW 530e
+5 Chevrolet Volt
+6 Volvo EX30
+7 BMW 330e
+8 MG ZS
+9 Mitsubishi Outlander
+10 BMW i3
+ALL CANDIDATES: any_crossing                   77.000000
+all_candidates_crossing       428.000000
+crossing_joint_classes        332.000000
+uniform_target_joint_gain       2.624111
+uniform_target_base           588.545145
+uniform_target_graph          944.797032
+uniform_target_history        808.634783
+uniform_target_joint         1120.298103
+remaining_edge_fraction      1155.738921
+history_touched_fraction     1220.959690
+target crossing 0
+candidate occurrences 300937
+equal product means any_crossing                 0.026241
+all_candidates_crossing      0.174730
+crossing_joint_classes       0.118916
+uniform_target_joint_gain    0.000888
+uniform_target_base          0.279982
+uniform_target_graph         0.412481
+uniform_target_history       0.359165
+uniform_target_joint         0.474467
+remaining_edge_fraction      0.504311
+history_touched_fraction     0.529082
+witness [{'battery': 'Fiat 500e', 'position': 282, 'operation_ids': [1342, 1347, 1344], 'roles': [[95, 27, -1], [97, 28, -1], [96, 27, -1]], 'graph_classes': [23, 23, 25], 'history_classes': [24, 25, 24], 'joint_classes': [26, 31, 28], 'recorded_target_id': 1283}]
+base_bound              52.247367
+graph_bound             54.611558
+history_bound           55.573137
+joint_bound             57.399108
+base_collision          61.059349
+graph_collision         58.142702
+history_collision       57.181188
+joint_collision         54.978527
+graph_gain               2.364191
+history_gain             3.325770
+joint_gain               5.151740
+interaction             -0.538220
+history_given_graph      2.787549
+graph_given_history      1.825971
+graph_improves           4.264358
+history_improves         7.467958
+joint_improves          10.006344
+both_improve             1.725972
+positive_interaction     0.000000
+negative_interaction     1.725972
+zero_interaction        98.274028
+                                 base_bound  graph_bound  history_bound  joint_bound   interaction
+battery_id battery                                                                                
+1          Fiat 500e              51.385280    55.607332      55.433058    56.880092 -2.775019e+00
+2          Chevrolet Spark        54.005713    54.933857      58.197330    59.125473  8.310053e-17
+3          Hyundai IONIQ 5        60.158165    68.354570      63.768500    71.964905  9.347733e-17
+4          BMW 530e               50.781308    53.053071      54.311032    55.202752 -1.380042e+00
+5          Chevrolet Volt         58.455918    58.757123      58.455918    58.757123  0.000000e+00
+6          Volvo EX30             48.647904    48.766952      50.989174    51.108222  1.057355e-16
+7          BMW 330e               52.300650    52.685265      53.807060    54.191675  5.337611e-17
+8          MG ZS                  48.412783    51.295168      51.897626    54.754527 -2.548420e-02
+9          Mitsubishi Outlander   52.445835    53.063966      58.916596    59.488940 -4.578755e-02
+10         BMW i3                 45.880116    49.598277      49.955074    52.517367 -1.155869e+00
+        base_bound  graph_bound  history_bound  joint_bound  interaction  history_given_graph  graph_given_history
+stage                                                                                                             
+early    26.706878    29.056173      26.893545    29.056173    -0.186667              0.00000             2.162628
+late     61.894905    62.531233      68.323738    68.404383    -0.555682              5.87315             0.080645
+middle   68.423295    72.526492      71.828553    75.055302    -0.876448              2.52881             3.226749
+base_bound       52.004256
+graph_bound      54.377661
+history_bound    55.346152
+joint_bound      57.178998
+interaction      -0.540558
+HISTORY ABLATION count_uniform             0.279982
+count_target              0.522474
+recency_uniform           0.359165
+recency_target            0.555731
+role_skill_uniform        0.279982
+role_skill_target         0.522474
+count_recency_uniform     0.359165
+count_recency_target      0.555731
+uniform_target_base       0.279982
+uniform_target_graph      0.412481
+uniform_target_history    0.359165
+base_bound                0.522474
+history_bound             0.555731
+        count_uniform  count_target  recency_uniform  recency_target  role_skill_uniform  role_skill_target  count_recency_uniform  count_recency_target  uniform_target_base  uniform_target_graph  uniform_target_history  base_bound  history_bound
+stage                                                                                                                                                                                                                                                 
+early        0.225573      0.267069         0.228012        0.268935            0.225573           0.267069               0.228012              0.268935             0.225573              0.466822                0.228012    0.267069       0.268935
+late         0.331302      0.618949         0.481566        0.683237            0.331302           0.618949               0.481566              0.683237             0.331302              0.349533                0.481566    0.618949       0.683237
+middle       0.283942      0.684233         0.369651        0.718286            0.283942           0.684233               0.369651              0.718286             0.283942              0.420745                0.369651    0.684233       0.718286

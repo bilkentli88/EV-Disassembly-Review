@@ -1,0 +1,15 @@
+{
+  "original_notebook": "E9_State_Aware_Baselines.ipynb",
+  "sha256": "023773bb4f03f9de5ebc221578a5aefdd3c2c5697cee048678773b18d82855b2",
+  "copied_code_cells": [
+    8,
+    11,
+    12,
+    13,
+    14,
+    16,
+    19
+  ],
+  "source_archive": "E9 principal experiment source archive",
+  "scope": "New MLP-only exploratory pilot; original repository is unchanged."
+}

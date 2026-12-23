@@ -1,0 +1,14 @@
+{
+  "recorded_protocol_signature": "79fd084b3bd6a1a2004b8f1e82063a1b0964b8e30e0de5de6fa80dbbb70ab8f2",
+  "recorded_protocol_file_sha256": "0cf3440a24f170f0d5cb729499e7e2ff3cc7b9b5737ba8a54fd3bc8281f52ec7",
+  "distributed_protocol_file_sha256": "4029b62ceedde01969871ad458dae79dfbabda436d63a1627464f2bb1c1cdc06",
+  "recorded_source_sha256": {
+    "run_pilot.py": "3eade4b34c6503a0d3514e42b8e011d70b3bf27e52f7a3e47eddc36b246ad4c9",
+    "baseline_core.py": "5e6a158bd8fcb513f754dd002964a1c5febc19c7914962aab565906a4b26122f"
+  },
+  "distributed_source_sha256": {
+    "run_pilot.py": "658d4f4e6b7cbd207b7d0b9e29dd94d78eb1bb0640f82c07a0c1b5eff8c52191",
+    "baseline_core.py": "5e6a158bd8fcb513f754dd002964a1c5febc19c7914962aab565906a4b26122f"
+  },
+  "scope": "Non-computational wording normalized in protocol and source comments/messages. Recorded run signature and checkpoint hashes retained; distributed copies checked separately."
+}

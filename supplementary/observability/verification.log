@@ -1,0 +1,16 @@
+Archive: 27 SHA-256 entries; nested ZIP integrity and 17 Python sources checked
+Audit: 2,271 states, 300,937 candidates, crossing counts and product-equal bounds verified
+base_bound       52.247367
+graph_bound      54.611558
+history_bound    55.573137
+joint_bound      57.399108
+Pilot: 60 score vectors, 1,805,622 scores, 13,626 state records; max metric error 9.89e-17
+                     h1      h3     mrr   bound
+condition                                      
+base            41.5899 59.9923 53.6235 52.2474
+graph           43.1448 61.0914 54.7630 54.3953
+graph_scrambled 42.7915 61.1226 54.6563 57.3151
+joint           42.8049 60.9358 54.6002 57.3151
+recency         41.0621 59.8750 53.3657 55.5731
+scrambled       41.2316 60.0060 53.4392 55.5731
+PASS — saved-output verification only; no feature reconstruction or new model fitting.

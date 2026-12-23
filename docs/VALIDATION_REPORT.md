@@ -1,0 +1,3 @@
+# Validation scope
+
+Run `python scripts/verify_all.py` from the repository root. This checks the file manifest, notebook syntax, principal fit and state aggregates, designated statistical contrasts, S5–S6 saved records, checkpoint hashes, extended audit records, S5 state alignment, and extended prediction metrics. See the current [verification log](OBSERVABILITY_VERIFICATION.log) for execution output. This is saved-results verification, not fresh training, raw-feature reconstruction, or engineering validation. Original principal candidate score vectors and optional checkpoint exports are not included.

@@ -1,0 +1,9 @@
+{
+  "state_records": 13626,
+  "fits": 60,
+  "max_score_metric_reconstruction_error": 9.8879238130678e-17,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "xgboost": "3.1.3"
+}

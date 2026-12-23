@@ -1,0 +1,44 @@
+rows 18144 replicate trajectories 864 all assertions passed
+conditional enumeration 120 5.8 5.8
+           early_difference  late_difference  transition  reverse
+family                                                           
+ER_dense           0.109086        -0.118345         1.0      0.0
+ER_sparse          0.378762        -0.381076         1.0      0.0
+cliques           -0.118924        -0.640625         0.0      0.0
+cycle              0.221354        -0.667824         1.0      0.0
+matching          -0.065972        -0.392361         0.0      0.0
+regular4           0.573206        -0.652778         1.0      0.0
+stage core
+                      base  graph_gain  history_gain  full_history_gain     joint   touched
+family    stage                                                                            
+ER_dense  early   0.592882    0.407118      0.298032           0.302373  1.000000  0.788773
+          middle  0.675347    0.324653      0.320933           0.324653  1.000000  0.991567
+          late    0.590567    0.285590      0.403935           0.409433  0.997975  1.000000
+ER_sparse early   0.365451    0.620370      0.241609           0.244792  0.992188  0.486400
+          middle  0.449405    0.465030      0.468254           0.477927  0.993056  0.861607
+          late    0.370660    0.221065      0.602141           0.623553  0.976273  0.970775
+cliques   early   0.081019    0.289641      0.408565           0.431424  0.576100  0.582755
+          middle  0.110863    0.518105      0.772817           0.852431  0.939732  0.961310
+          late    0.078414    0.179977      0.820602           0.921586  0.915220  1.000000
+cycle     early   0.056134    0.380498      0.159144           0.162616  0.618345  0.312789
+          middle  0.062500    0.155506      0.520833           0.573909  0.751488  0.736359
+          late    0.055266    0.024884      0.692708           0.891493  0.765625  0.965278
+matching  early   0.041667    0.000000      0.065972           0.065972  0.107639  0.173611
+          middle  0.041667    0.000000      0.229167           0.229167  0.270833  0.500000
+          late    0.041667    0.000000      0.392361           0.392361  0.434028  0.826389
+regular4  early   0.074942    0.923322      0.350116           0.368924  1.000000  0.503762
+          middle  0.096974    0.758681      0.740823           0.827381  0.995784  0.925099
+          late    0.072917    0.144097      0.796875           0.925926  0.895833  0.996238
+all conditions transition      0.828704
+reverse         0.000000
+early_graph     0.828704
+late_history    1.000000
+by policy               transition  reverse
+policy                           
+concentrated    0.826389      0.0
+dispersed       0.833333      0.0
+random          0.826389      0.0
+by labels              transition  reverse
+labels                          
+homogeneous    0.666667      0.0
+typed          0.990741      0.0

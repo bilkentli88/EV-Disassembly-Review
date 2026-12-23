@@ -1,0 +1,13 @@
+{
+  "dataset_hashes": "all four matched",
+  "products": 10,
+  "states": 2271,
+  "previous_audit_state_multiplicities": "all 11 levels exactly reproduced in every state",
+  "published_original_S5_state_rows": "not independently compared; same reconstructed feature builder as previous audit",
+  "factorial_intersection": "exact equality for every target class",
+  "recorded_group_invariance": "passed for every target class",
+  "metric": "ideal per-query target-class ranking, uniform tie-breaking; not achieved accuracy",
+  "interaction": "joint - graph - history + base; descriptive bound-scale interaction, not information-theoretic synergy or causal attribution",
+  "units": "percent for bounds and indicator means, percentage points for differences",
+  "aggregation": "equal product weights; stages equal products within stage"
+}

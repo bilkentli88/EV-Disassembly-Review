@@ -1,0 +1,7 @@
+# Data and verification provenance
+
+The principal E9–E11 records, S5 input-resolution audit, S6 recorded-action-group pilot and extended observability experiments use the KIT EV battery disassembly dataset (https://doi.org/10.35097/emz24pksshndq468). Dataset hashes are in [data instructions](../data/README.md). Scientific measurements and model checkpoints are preserved. Documentation and non-computational notebook text are normalized for this distribution; current file hashes are listed in [the integrity manifest](../provenance/file_manifest.json).
+
+E10 includes 120 reused E9 endpoints and 180 fresh fits. E11 includes 210 fresh fits; the E9 and E11 Real baselines are not interchangeable. Source export hashes are listed in [source archives](../provenance/source_archives.json). The additional S5–S6 archive and extended observability archive contain the same files as their extracted copies. The direct S5 comparison verifies candidate counts and three target multiplicities for all 2,271 states, not full feature-vector or partition equality.
+
+The supporting analyses are separate protocols and must not be pooled with principal E9–E11 results. The recency ranking pilot uses a single seed and a different feature schema and training budget. The verification commands reconstruct saved metrics and test integrity; they do not retrain models, regenerate all raw-data features or validate physical feasibility. AI assistance was used in code development, analysis and documentation; the author is responsible for the research and interpretation.

@@ -1,0 +1,7 @@
+{
+  "additional_analysis_archive": {
+    "repository_path": "supplementary/Additional_Analyses.zip",
+    "sha256": "162fe30dc180e7a5fe94d2571477ccb21b8b6b4321fb7688a174d848c28a97d6"
+  },
+  "scope": "Current distribution archive; numerical records and model checkpoints retained."
+}

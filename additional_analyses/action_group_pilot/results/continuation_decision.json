@@ -1,0 +1,20 @@
+{
+  "screen_met": false,
+  "splits": [
+    {
+      "split": "product",
+      "gain_pp": -0.10351158255755,
+      "product_wins": 2,
+      "exact_change_pp": -0.1224516651242,
+      "passed": false
+    },
+    {
+      "split": "manufacturer",
+      "gain_pp": -0.51303048289652,
+      "product_wins": 1,
+      "exact_change_pp": -0.37510527696678,
+      "passed": false
+    }
+  ],
+  "interpretation": "Exploratory descriptive performance criterion; not a significance test."
+}
